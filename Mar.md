@@ -1,5 +1,9 @@
 1234567u890012345
 
+* [Building an e-ink picture frame that displays an iCloud photo album](https://ben.page/eink)
+
+
+
 * [Tools and apps for Technical Theater](https://www.captitles.com/apps-for-technical-theatre)
 
 
