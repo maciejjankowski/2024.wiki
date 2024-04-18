@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Working Theorys](https://www.workingtheorys.com/p/before-the-crowd)
+
+
+
 * [Installing aider](https://aider.chat/docs/install.html)
 
 
