@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The Dumber Side of Smart People](https://collabfund.com/blog/the-dumber-side-of-smart-people/)
+
+
+
 * [Explorative Programming](https://blog.dziban.net/essays/explorative-programming/)
 
 
