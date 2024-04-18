@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Explorative Programming](https://blog.dziban.net/essays/explorative-programming/)
+
+
+
 * [MILLER’S BOOK REVIEW 📚](https://www.millersbookreview.com/p/jamie-kreiner-how-to-focus)
 
 
