@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Sleep, mood disorders, and the ketogenic diet: potential therapeutic targets for bipolar disorder and schizophrenia](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10899493/)
+
+
+
 * [The Dumber Side of Smart People](https://collabfund.com/blog/the-dumber-side-of-smart-people/)
 
 
