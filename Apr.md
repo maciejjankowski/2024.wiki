@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The secret to finding the best idea ever? First think about the absolute worst](https://timharford.com/2024/02/the-secret-to-finding-the-best-idea-ever-first-think-about-the-absolute-worst/)
+
+
+
 * [Working Theorys](https://www.workingtheorys.com/p/before-the-crowd)
 
 
