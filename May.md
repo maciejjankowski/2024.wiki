@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Karaniya Metta Sutta: The Buddha's Words on Loving-Kindness](https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.08.amar.html)
+[[buddhism]]
+
+
 * [Pushing ChatGPT's Structured Data Support To Its Limits](https://minimaxir.com/2023/12/chatgpt-structured-data/)
 [[AI]]
 
