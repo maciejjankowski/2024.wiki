@@ -1,6 +1,8 @@
 Welcome to the 2024 wiki!
 ### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
 
+[sc board](https://trello.com/b/we040RUs/soulcaptain)
+
 ## Tools
 * [app to fight depression](https://wuju.app/#!/topics/intro)
 * [job is done](https://jobs-done.vercel.app/)
