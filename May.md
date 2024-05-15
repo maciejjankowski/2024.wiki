@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Aim, fire, scan: the 80/20 of executing on big projects](https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a)
+[[productivity]]
+
+
 * [What PWA Can Do Today](https://whatpwacando.today/)
 [[webdev]]
 
