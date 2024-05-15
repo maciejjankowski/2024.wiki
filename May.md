@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Advertisement](https://www.theparisreview.org/blog/2023/01/19/sometimes-a-little-bullshit-is-fine-a-conversation-with-charles-simic/)
+[[article]]
+
+
 * [how we owned almost all of america's fast food chains](https://kibty.town/blog/chattr/)
 [[hack]]
 
