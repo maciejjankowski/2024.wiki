@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [How To Escape The Startup Trough Of Sorrow](https://www.briefmix.com/startup/trough-of-sorrow)
+[[startup]]
+
+
 * [Karaniya Metta Sutta: The Buddha's Words on Loving-Kindness](https://www.accesstoinsight.org/tipitaka/kn/snp/snp.1.08.amar.html)
 [[buddhism]]
 
