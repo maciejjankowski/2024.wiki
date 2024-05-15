@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Pushing ChatGPT's Structured Data Support To Its Limits](https://minimaxir.com/2023/12/chatgpt-structured-data/)
+[[AI]]
+
+
 * [Advertisement](https://www.theparisreview.org/blog/2023/01/19/sometimes-a-little-bullshit-is-fine-a-conversation-with-charles-simic/)
 [[article]]
 
