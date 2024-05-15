@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Michael’s Substack](https://michaeldehaan.substack.com/p/what-we-train-our-brains-for)
+[[psychology]]
+
+
 * [How To Escape The Startup Trough Of Sorrow](https://www.briefmix.com/startup/trough-of-sorrow)
 [[startup]]
 
