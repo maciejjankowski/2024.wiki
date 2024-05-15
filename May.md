@@ -1,5 +1,6 @@
 worth checking:
 
+* [VideoPrism: A foundational visual encoder for video understanding](https://research.google/blog/videoprism-a-foundational-visual-encoder-for-video-understanding/) [[AI]]
 * [Found: the dial in the brain that controls the immune system](https://www.nature.com/articles/d41586-024-01259-2)
 * [AI Copilots Are Changing How Coding Is Taught ](https://spectrum.ieee.org/ai-coding)
 * [100% Free AI Startup / Business Idea Generator](https://supalaunch.com/tools/startup-idea-generator)
