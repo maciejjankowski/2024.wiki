@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [](https://davidepstein.substack.com/p/why-you-should-plan-to-get-less-done)
+* [why-you-should-plan-to-get-less-done](https://davidepstein.substack.com/p/why-you-should-plan-to-get-less-done)
 [[productivity]]
 
 
