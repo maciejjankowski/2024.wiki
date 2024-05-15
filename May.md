@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [how we owned almost all of america's fast food chains](https://kibty.town/blog/chattr/)
+[[hack]]
+
+
 
 * [Faking Bluetooth LE](https://dmitry.gr/?r=05.Projects&proj=11.%20Bluetooth%20LE%20fakery) [[hack]]
 
