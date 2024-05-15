@@ -1,5 +1,6 @@
 worth checking:
 
+* [Found: the dial in the brain that controls the immune system](https://www.nature.com/articles/d41586-024-01259-2)
 * [AI Copilots Are Changing How Coding Is Taught ](https://spectrum.ieee.org/ai-coding)
 * [100% Free AI Startup / Business Idea Generator](https://supalaunch.com/tools/startup-idea-generator)
 
