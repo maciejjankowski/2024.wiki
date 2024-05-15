@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [What PWA Can Do Today](https://whatpwacando.today/)
+[[webdev]]
+
+
 * [why-you-should-plan-to-get-less-done](https://davidepstein.substack.com/p/why-you-should-plan-to-get-less-done)
 [[productivity]]
 
