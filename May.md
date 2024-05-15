@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [](https://davidepstein.substack.com/p/why-you-should-plan-to-get-less-done)
+[[productivity]]
+
+
 * [Launch HN: AgentHub (YC W24) – A no-code automation platform | Hacker News](https://news.ycombinator.com/item?id=39302870) [[AI]]
 
 
