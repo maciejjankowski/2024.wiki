@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Launch HN: AgentHub (YC W24) – A no-code automation platform | Hacker News](https://news.ycombinator.com/item?id=39302870) [[AI]]
+
+
+
 * [Chrome Music Lab - Song Maker](https://musiclab.chromeexperiments.com/Song-Maker)
 
 * [VideoPrism: A foundational visual encoder for video understanding](https://research.google/blog/videoprism-a-foundational-visual-encoder-for-video-understanding/) [[AI]]
