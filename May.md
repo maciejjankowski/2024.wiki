@@ -4,7 +4,7 @@ worth checking:
 
 
 
-* [voice cloning - openvoice](https://github.com/myshell-ai/OpenVoice?tab=readme-ov-file)
+* [voice cloning - openvoice](https://github.com/myshell-ai/OpenVoice?tab=readme-ov-file) [[AI]]
 
 * [Michael’s Substack](https://michaeldehaan.substack.com/p/what-we-train-our-brains-for)
 [[psychology]]
