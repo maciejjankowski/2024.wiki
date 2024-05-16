@@ -1,5 +1,6 @@
 worth checking:
 
+* [Inside a low budget consumer hardware espionage implant](https://ha.cking.ch/s8_data_line_locator/)
 * [Veo generative video](https://deepmind.google/technologies/veo/) [[AI]]
 
 
