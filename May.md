@@ -1,5 +1,6 @@
 worth checking:
 
+* [PaliGemma is a lightweight open vision-language model ](https://ai.google.dev/gemma/docs/paligemma) [[AI]]
 * [open source e-ink monitor](https://github.com/Modos-Labs/Glider)
 * [Inside a low budget consumer hardware espionage implant](https://ha.cking.ch/s8_data_line_locator/)
 * [Veo generative video](https://deepmind.google/technologies/veo/) [[AI]]
