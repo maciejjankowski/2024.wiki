@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Juggle Priorities: Decide Which Balls Are Glass and Which Are Plastic](https://ashleyjanssen.com/how-to-juggle-priorities-decide-which-balls-are-glass-and-which-are-plastic/)
 * [NVM raspberry](https://www.raspberrypi.com/news/m-2-hat-on-sale-now-for-12/) [[raspberrypi]] [[pi]]
 * [Pen Plotter Programming: The Basics](https://medium.com/@fogleman/pen-plotter-programming-the-basics-ec0407ab5929)
 * [PaliGemma is a lightweight open vision-language model ](https://ai.google.dev/gemma/docs/paligemma) [[AI]]
