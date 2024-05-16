@@ -1,5 +1,6 @@
 worth checking:
 
+* [Pen Plotter Programming: The Basics](https://medium.com/@fogleman/pen-plotter-programming-the-basics-ec0407ab5929)
 * [PaliGemma is a lightweight open vision-language model ](https://ai.google.dev/gemma/docs/paligemma) [[AI]]
 * [open source e-ink monitor](https://github.com/Modos-Labs/Glider)
 * [Inside a low budget consumer hardware espionage implant](https://ha.cking.ch/s8_data_line_locator/)
