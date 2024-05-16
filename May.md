@@ -1,6 +1,6 @@
 worth checking:
 
-* [Veo](https://deepmind.google/technologies/veo/) [[AI]]
+* [Veo generative video](https://deepmind.google/technologies/veo/) [[AI]]
 
 
 
