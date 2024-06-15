@@ -2,6 +2,12 @@ worth checking:
 
 
 
+* [
+Uncensor any LLM with abliteration
+](https://huggingface.co/blog/mlabonne/abliteration)
+
+
+
 * [progressive-web-apps-pwa-phishing](https://mrd0x.com/progressive-web-apps-pwa-phishing/)
 
 
