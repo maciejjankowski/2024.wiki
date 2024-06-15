@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [mr.d0x](https://mrd0x.com/progressive-web-apps-pwa-phishing/)
+* [progressive-web-apps-pwa-phishing](https://mrd0x.com/progressive-web-apps-pwa-phishing/)
 
 
 
