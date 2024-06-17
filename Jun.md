@@ -3,6 +3,12 @@ worth checking:
 
 
 * [
+        Global navigation
+      ](https://github.com/promptfoo/promptfoo)
+
+
+
+* [
 Uncensor any LLM with abliteration
 ](https://huggingface.co/blog/mlabonne/abliteration)
 
