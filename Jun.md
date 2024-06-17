@@ -3,7 +3,7 @@ worth checking:
 
 
 * [
-        Global navigation
+        LLM red team
       ](https://github.com/promptfoo/promptfoo)
 
 
