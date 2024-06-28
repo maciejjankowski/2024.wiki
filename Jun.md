@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [Daniel's Blog](https://danilafe.com/blog/blog_microfeatures/)
+* [blog_microfeatures](https://danilafe.com/blog/blog_microfeatures/)
 
 
 
