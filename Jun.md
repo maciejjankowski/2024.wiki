@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Daniel's Blog](https://danilafe.com/blog/blog_microfeatures/)
+
+
+
 * [
         LLM red team
       ](https://github.com/promptfoo/promptfoo)
