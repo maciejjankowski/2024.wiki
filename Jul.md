@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The swiss army knife of lossless video/audio editing](https://github.com/mifi/lossless-cut)
+
+
+
 * [Chaos Engineering in Frontend Development: A Comprehensive Guide to Enhancing Application Resilience](https://omid.dev/2024/07/01/chaos-engineering-in-frontend-development/)
 
 
