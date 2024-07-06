@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Which business do you guys think is gonna boom in next few years?](https://www.reddit.com/r/Entrepreneur/comments/1d9qm02/which_business_do_you_guys_think_is_gonna_boom_in/)
+
+
+
 * [Anxiety and Procrastination: How They’re Connected and What to Do About It](https://solvingprocrastination.com/anxiety/)
 
 
