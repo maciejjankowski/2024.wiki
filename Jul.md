@@ -2,6 +2,12 @@ worth checking:
 
 
 
+* [
+        A drop-in replacement for SQS designed for great developer experience and efficiency.
+      ](https://github.com/poundifdef/SmoothMQ)
+
+
+
 * [Overview](https://reflowhq.com/projects/1788562313)
 
 
