@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Take control of your AI agents](https://github.com/PrefectHQ/ControlFlow)
+
+
+
 * [The swiss army knife of lossless video/audio editing](https://github.com/mifi/lossless-cut)
 
 
