@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Your creativity, unblocked with Figma AI](https://www.figma.com/ai/)
+
+
+
 * [Builder.io: Visual Development Platform](https://builder.io/content)
 
 
