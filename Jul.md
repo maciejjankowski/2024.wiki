@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Chaos Engineering in Frontend Development: A Comprehensive Guide to Enhancing Application Resilience](https://omid.dev/2024/07/01/chaos-engineering-in-frontend-development/)
+
+
+
 * [
         A drop-in replacement for SQS designed for great developer experience and efficiency.
       ](https://github.com/poundifdef/SmoothMQ)
