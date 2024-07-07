@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Mitigating Skeleton Key, a new type of generative AI jailbreak technique](https://www.microsoft.com/en-us/security/blog/2024/06/26/mitigating-skeleton-key-a-new-type-of-generative-ai-jailbreak-technique/)
+
+
+
 * [Pipes](https://www.pipes.digital/docs)
 
 
