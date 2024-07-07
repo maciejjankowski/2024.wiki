@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [Documentation](https://www.pipes.digital/docs)
+* [Pipes](https://www.pipes.digital/docs)
 
 
 
