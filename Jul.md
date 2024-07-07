@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Documentation](https://www.pipes.digital/docs)
+
+
+
 * [Elixir for Humans Who Know Python](https://hibox.live/elixir-for-humans-who-know-python#letsgo)
 
 
