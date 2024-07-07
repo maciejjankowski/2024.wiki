@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Elixir for Humans Who Know Python](https://hibox.live/elixir-for-humans-who-know-python#letsgo)
+
+
+
 * [Take control of your AI agents](https://github.com/PrefectHQ/ControlFlow)
 
 
