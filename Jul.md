@@ -2,6 +2,9 @@ worth checking:
 
 
 
+* [jpeg debugging](https://sin-ack.github.io/posts/jpg-loader-bork/) [[folklore]]
+
+
 * [Mitigating Skeleton Key, a new type of generative AI jailbreak technique](https://www.microsoft.com/en-us/security/blog/2024/06/26/mitigating-skeleton-key-a-new-type-of-generative-ai-jailbreak-technique/)
 
 
