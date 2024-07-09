@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Introducing Micro Agent: An (Actually Reliable) AI Coding Agent](https://www.builder.io/blog/micro-agent)
+
+
+
 * [Builder.io: Visual Development Platform](https://builder.io/content)
 
 
