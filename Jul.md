@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [codellama
+](https://www.ollama.com/library/codellama)
+
+
+
 * [deepseek-coder
 ](https://www.ollama.com/library/deepseek-coder) [[AI]]
 
