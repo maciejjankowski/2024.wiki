@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [
+        An AI agent that writes (actually useful) code for you](https://github.com/BuilderIO/micro-agent)
+
+
+
 
 * [Is the post-COVID-19 syndrome a severe impairment of acetylcholine-orchestrated neuromodulation that responds to nicotine administration?](https://bioelecmed.biomedcentral.com/articles/10.1186/s42234-023-00104-7) [[covid]] [[medical]]
 
