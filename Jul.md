@@ -2,6 +2,43 @@ worth checking:
 
 
 
+
+* [phi3
+](https://www.ollama.com/library/phi3)
+
+
+* [deepseek-coder-v2
+](https://www.ollama.com/library/deepseek-coder-v2)
+
+
+* [mistral
+](https://www.ollama.com/library/mistral)
+
+
+* [dolphin-llama3
+](https://www.ollama.com/library/dolphin-llama3)
+
+
+* [starcoder2
+](https://www.ollama.com/library/starcoder2)
+
+
+
+* [nous-hermes2
+](https://www.ollama.com/library/nous-hermes2)
+
+
+* [starcoder
+](https://www.ollama.com/library/starcoder)
+
+
+
+* [!codestral
+](https://www.ollama.com/library/codestral)
+
+* [codegemma
+](https://www.ollama.com/library/codegemma)
+
 * [codellama
 ](https://www.ollama.com/library/codellama)
 
