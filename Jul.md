@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [deepseek-coder
+](https://www.ollama.com/library/deepseek-coder) [[AI]]
+
+
 * [Introducing Micro Agent: An (Actually Reliable) AI Coding Agent](https://www.builder.io/blog/micro-agent)
 
 
