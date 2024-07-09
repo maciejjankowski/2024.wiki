@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Create your free online school!](https://www.learnworlds.com/getstarted/)
+
+
+
 
 * [phi3
 ](https://www.ollama.com/library/phi3)
