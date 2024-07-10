@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [Your library](https://edu.devstyle.pl/library)
+* [kursy devstyle](https://edu.devstyle.pl/library) [[kursy]]
 
 
 
