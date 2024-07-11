@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [Quickstart](https://docs.airbyte.com/using-airbyte/getting-started/oss-quickstart)
+* [airbyte ETL?](https://docs.airbyte.com/using-airbyte/getting-started/oss-quickstart)
 
 
 
