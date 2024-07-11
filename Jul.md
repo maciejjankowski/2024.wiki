@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Quickstart](https://docs.airbyte.com/using-airbyte/getting-started/oss-quickstart)
+
+
+
 * [kursy devstyle](https://edu.devstyle.pl/library) [[kursy]]
 
 
