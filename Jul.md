@@ -2,6 +2,9 @@ worth checking:
 
 
 
+
+* [json resume - Profile Studio](https://profile-studio.netlify.app/#/preview)
+
 * [What Is Koel? ​](https://docs.koel.dev/guide/what-is-koel#installation)
 
 
