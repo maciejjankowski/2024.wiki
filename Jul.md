@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [What Is Koel? ​](https://docs.koel.dev/guide/what-is-koel#installation)
+
+
+
 * [The Overengineered Resume with Zola, JSON Resume, Weasyprint, and Nix](https://ktema.org/articles/the-overengineered-resume/)
 
 
