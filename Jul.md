@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The Overengineered Resume with Zola, JSON Resume, Weasyprint, and Nix](https://ktema.org/articles/the-overengineered-resume/)
+
+
+
 * [airbyte ETL?](https://docs.airbyte.com/using-airbyte/getting-started/oss-quickstart)
 
 
