@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [unique collection of small and useful freeware utilities, NirSoft - freeware utilities: password recovery, system utilities, desktop utilities](https://www.nirsoft.net/)
+
+
+
 * [BoilerplateHub](https://boilerplatehub.com/)
 
 
