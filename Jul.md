@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Transfer learning and fine-tuning](https://www.tensorflow.org/tutorials/images/transfer_learning)
+
+
+
 * [Tracking a Cat with TensorFlow Object Detection Model and Coral Edge Device for Inference](https://medium.com/@iskandre/tracking-a-cat-with-tensorflow-object-detection-model-and-coral-edge-device-for-inference-541d8ddc26d9)
 
 
