@@ -8,6 +8,7 @@ Welcome to the 2024 wiki!
 * [app to fight depression](https://wuju.app/#!/topics/intro)
 * [job is done](https://jobs-done.vercel.app/)
 * [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
+* [My habits](https://rdht.vercel.app/habits)
 
 
 * [Tools for better thinking](https://untools.co/)
