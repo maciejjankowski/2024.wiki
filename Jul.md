@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [API](https://revealjs.com/api/)
+
+
+
 * [Hakim El Hattab](https://hakim.se/)
 
 
