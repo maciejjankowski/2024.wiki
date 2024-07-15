@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Tracking a Cat with TensorFlow Object Detection Model and Coral Edge Device for Inference](https://medium.com/@iskandre/tracking-a-cat-with-tensorflow-object-detection-model-and-coral-edge-device-for-inference-541d8ddc26d9)
+
+
+
 * [unique collection of small and useful freeware utilities, NirSoft - freeware utilities: password recovery, system utilities, desktop utilities](https://www.nirsoft.net/)
 
 
