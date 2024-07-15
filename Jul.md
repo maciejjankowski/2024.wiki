@@ -1,7 +1,7 @@
 worth checking:
 
 
-
+* [[Kursy]]
 * [Transfer learning and fine-tuning](https://www.tensorflow.org/tutorials/images/transfer_learning)
 
 
