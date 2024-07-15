@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [My habits](https://rdht.vercel.app/habits)
+
+
+
 * [API](https://revealjs.com/api/)
 
 
