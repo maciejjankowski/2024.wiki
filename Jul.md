@@ -1,6 +1,10 @@
 worth checking:
 
 
+
+* [Hakim El Hattab](https://hakim.se/)
+
+
 * [[Kursy]]
 * [Transfer learning and fine-tuning](https://www.tensorflow.org/tutorials/images/transfer_learning)
 
