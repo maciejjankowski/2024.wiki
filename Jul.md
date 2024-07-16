@@ -2,6 +2,12 @@ worth checking:
 
 
 
+* [
+        Transform JSON objects using vector embeddings
+      ](https://github.com/rectanglehq/Shapeshift)
+
+
+
 * [My habits](https://rdht.vercel.app/habits)
 
 
