@@ -1,7 +1,7 @@
 worth checking:
 
 
-
+* [neuroplasticity](https://www.nature.com/articles/s41586-024-07624-5)
 * [
         Transform JSON objects using vector embeddings
       ](https://github.com/rectanglehq/Shapeshift)
