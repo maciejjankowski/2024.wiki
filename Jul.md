@@ -1,6 +1,9 @@
 worth checking:
 
 
+
+* [Magic Mushrooms May Have Shaped Our Consciousness](https://www.popularmechanics.com/science/a61678397/magic-mushrooms-psilocybin-human-consciousness/)
+
 * [Promises From The Ground Up](https://www.joshwcomeau.com/javascript/promises/)
 * [neuroplasticity](https://www.nature.com/articles/s41586-024-07624-5)
 * [
