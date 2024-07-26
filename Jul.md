@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: How did you acquire your first customers for a consumer SaaS? | Hacker News](https://news.ycombinator.com/item?id=40996370)
 * [ Bulma Documentation](https://bulma.io/documentation/)
 * [PureCSS](https://purecss.io/start/)
 
