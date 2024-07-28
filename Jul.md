@@ -1,5 +1,6 @@
 worth checking:
 
+* [What PWA Can Do Today](https://whatpwacando.today/)
 * [Mistral NeMo - small model](https://mistral.ai/news/mistral-nemo/) [[AI]]
 * [Foliate - ebook reader linux](https://johnfactotum.github.io/foliate/)
 * [Codestral Mamba](https://mistral.ai/news/codestral-mamba/) [[AI]]
