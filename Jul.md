@@ -1,5 +1,6 @@
 worth checking:
 
+* [1. SQLite Always Validates Its Inputs](https://www.sqlite.org/security.html)
 * [A scientist took a psychedelic drug — and watched his own brain 'fall apart'](https://www.npr.org/sections/shots-health-news/2024/07/18/g-s1-11501/psilocybin-psychedelic-drug-brain-plasticity-depression-addiction)
 * [Catalog of Dark Patterns](https://hallofshame.design/collection/)
 * [Snippets browser](https://snippp.io/browse/ts)
