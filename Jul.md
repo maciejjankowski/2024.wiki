@@ -1,5 +1,6 @@
 worth checking:
 
+* [Catalog of Dark Patterns](https://hallofshame.design/collection/)
 * [Snippets browser](https://snippp.io/browse/ts)
 * [Say hello to tinyPod.](https://thetinypod.com/#how)
 
