@@ -1,5 +1,6 @@
 worth checking:
 
+* [Mistral NeMo - small model](https://mistral.ai/news/mistral-nemo/) [[AI]]
 * [Foliate - ebook reader linux](https://johnfactotum.github.io/foliate/)
 * [Codestral Mamba](https://mistral.ai/news/codestral-mamba/) [[AI]]
 * [1. SQLite Always Validates Its Inputs](https://www.sqlite.org/security.html)
