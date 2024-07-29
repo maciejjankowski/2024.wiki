@@ -1,5 +1,8 @@
 worth checking:
 
+
+
+* [Beyond hypermodern - python](https://rdrn.me/postmodern-python/) [[programming]]
 * [What PWA Can Do Today](https://whatpwacando.today/)
 * [Mistral NeMo - small model](https://mistral.ai/news/mistral-nemo/) [[AI]]
 * [Foliate - ebook reader linux](https://johnfactotum.github.io/foliate/)
