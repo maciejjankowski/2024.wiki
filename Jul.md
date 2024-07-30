@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | JSON UI Generator |  | ](https://boringui.vercel.app/)
+
+
+
 * [oneiric tools Ondřej Žára](https://ondras.zarovi.cz/#utils)
 * [ | Unquoted service paths: The new frontier in script kiddie security vulnerability reports | 1 comment | Unquoted service paths: The new frontier in script kiddie security vulnerability reports - The Old New Thing](https://devblogs.microsoft.com/oldnewthing/20240723-00/?p=110032)
 * [Beyond hypermodern - python](https://rdrn.me/postmodern-python/) [[programming]]
