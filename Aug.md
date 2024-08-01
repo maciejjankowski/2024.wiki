@@ -1,5 +1,6 @@
 worth checking:
 
+* [Build a standalone executable from a Lua program. | Global navigation | Navigation Menu | ers35/luastatic: Build a standalone executable from a Lua program.](https://github.com/ers35/luastatic)
 * [Creating standalone Lua executables - Stack Overflow](https://stackoverflow.com/a/1150047/678074)
 * [ Compiling Common Lisp to an executable - Stack Overflow](https://stackoverflow.com/questions/14171849/compiling-common-lisp-to-an-executable)
 * [Sample Lua and C code to help you learn how to write Lua-based APIs. | Global navigation | Navigation Menu | tylerneylon/APIsWithLua: Sample Lua and C code to help you learn how to write Lua-based APIs.](https://github.com/tylerneylon/APIsWithLua)
