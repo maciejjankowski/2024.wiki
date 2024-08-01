@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Serial over usb on RPI Zero W | Serial over usb on RPI Zero W - Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=228236)
 * [ |  | Online motion design and video editor | PIKIMOV ☆ Free web-based motion design and video editor](https://pikimov.com/)
 * [ | libraries and tools for lua | Not actively developed | Luiz Henrique de Figueiredo: Libraries and tools for Lua](https://web.tecgraf.puc-rio.br/~lhf/ftp/lua/#srlua)
 * [Build a standalone executable from a Lua program. | Global navigation | Navigation Menu | ers35/luastatic: Build a standalone executable from a Lua program.](https://github.com/ers35/luastatic)
