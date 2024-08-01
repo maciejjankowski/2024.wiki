@@ -1,5 +1,6 @@
 worth checking:
 
+* [Sample Lua and C code to help you learn how to write Lua-based APIs. | Global navigation | Navigation Menu | tylerneylon/APIsWithLua: Sample Lua and C code to help you learn how to write Lua-based APIs.](https://github.com/tylerneylon/APIsWithLua)
 * [ | Programming in Lua (first edition) | Contents | Programming in Lua (first edition)](https://www.lua.org/pil/contents.html)
 
 
