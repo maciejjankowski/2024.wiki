@@ -1,5 +1,6 @@
 worth checking:
 
+* [ |  | Online motion design and video editor | PIKIMOV ☆ Free web-based motion design and video editor](https://pikimov.com/)
 * [ | libraries and tools for lua | Not actively developed | Luiz Henrique de Figueiredo: Libraries and tools for Lua](https://web.tecgraf.puc-rio.br/~lhf/ftp/lua/#srlua)
 * [Build a standalone executable from a Lua program. | Global navigation | Navigation Menu | ers35/luastatic: Build a standalone executable from a Lua program.](https://github.com/ers35/luastatic)
 * [Creating standalone Lua executables - Stack Overflow](https://stackoverflow.com/a/1150047/678074)
