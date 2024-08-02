@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Lapis | MODELS | Models - Lapis Reference Manual](https://leafo.net/lapis/reference/models.html#class-methods/Model:singular_name)
+
+
+
 * [ | Observational Hazard | David Kopec's Blog | After 10 Years, Yelp Gave My App 4 Days ~ Observational Hazard](http://www.observationalhazard.com/2024/07/after-10-years-yelp-gave-my-app-4-days_29.html)
 
 
