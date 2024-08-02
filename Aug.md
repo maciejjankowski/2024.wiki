@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Oscar, an open-source contributor agent architecture | Goals | Oscar, an open-source contributor agent architecture](https://go.googlesource.com/oscar/+/refs/heads/master/README.md)
+
+
+
 * [ | How Google handles JavaScript throughout the indexing process | The evolution of Google’s rendering capabilities | How Google handles JavaScript throughout the indexing process – Vercel](https://vercel.com/blog/how-google-handles-javascript-throughout-the-indexing-process)
 
 
