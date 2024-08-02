@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | about us | knowledge | 100R — about us](https://100r.co/site/about_us.html)
+
+
+
 * [ | Announcing Flux by Black Forest Labs: The Next Leap in Text-to-Image Models | Sign up for more like this. | Announcing Flux by Black Forest Labs: The Next Leap in Text-to-Image Models](https://blog.fal.ai/flux-the-largest-open-sourced-text2img-model-now-available-on-fal/)
 
 
