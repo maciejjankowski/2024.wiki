@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Lessons learned in 35 years of making software | By Jim Grey | Lessons learned in 35 years of making software – Jim Grey](https://dev.jimgrey.net/2024/07/03/lessons-learned-in-35-years-of-making-software/)
+
+
+
 * [ | Come Grow With Us | DELVE Benefits Include: | Careers | Join the DELVE Team](https://delvedeeper.com/company/careers/)
 
 
