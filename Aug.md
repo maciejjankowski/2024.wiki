@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Announcing Flux by Black Forest Labs: The Next Leap in Text-to-Image Models | Sign up for more like this. | Announcing Flux by Black Forest Labs: The Next Leap in Text-to-Image Models](https://blog.fal.ai/flux-the-largest-open-sourced-text2img-model-now-available-on-fal/)
+
+
+
 * [ | Oscar, an open-source contributor agent architecture | Goals | Oscar, an open-source contributor agent architecture](https://go.googlesource.com/oscar/+/refs/heads/master/README.md)
 
 
