@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [ | Ship your startup
+in days,not weeks | Supercharge your app instantly, launch faster, make $ | Launch Your Startup in Days, Not Weeks | ShipFast](https://shipfa.st/)
+
+
+
 * [The best free SaaS base for GenAI, LLM, and other AI Services. Ship your next Generative AI startups in days. | Global navigation | Navigation Menu | vietanhdev/shipfast: The best free SaaS base for GenAI, LLM, and other AI Services. Ship your next Generative AI startups in days.](https://github.com/vietanhdev/shipfast)
 
 
