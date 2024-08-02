@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Parasites Are Everywhere. Why Do So Few Researchers Study Them? | Looks like your ad blocker is on. | Parasites Are Everywhere. Why Do So Few Researchers Study Them? | Smithsonian](https://www.smithsonianmag.com/science-nature/parasites-are-everywhere-so-why-do-so-few-researchers-study-them-180984753/)
+
+
+
 * [ | Lapis | MODELS | Models - Lapis Reference Manual](https://leafo.net/lapis/reference/models.html#class-methods/Model:singular_name)
 
 
