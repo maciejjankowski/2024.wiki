@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How Google handles JavaScript throughout the indexing process | The evolution of Google’s rendering capabilities | How Google handles JavaScript throughout the indexing process – Vercel](https://vercel.com/blog/how-google-handles-javascript-throughout-the-indexing-process)
+
+
+
 * [ | { datagubbe } | The Effect of CRTs on Pixel Art | The Effect of CRTs on Pixel Art | datagubbe.se](https://www.datagubbe.se/crt/)
 
 
