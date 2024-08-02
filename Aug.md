@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | GSK Careers Job Search | 16 Results | GSK Careers Apply](https://jobs.gsk.com/en-gb/jobs?keywords=project%20manager&location=Warsaw&page=1)
+
+
+
 * [ | Creating a web API with Lua using Nginx OpenResty | DEV Community | Creating a web API with Lua using Nginx OpenResty - DEV Community](https://dev.to/forkbomb/creating-an-api-with-lua-using-openresty-42mc)
 
 
