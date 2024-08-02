@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The best free SaaS base for GenAI, LLM, and other AI Services. Ship your next Generative AI startups in days. | Global navigation | Navigation Menu | vietanhdev/shipfast: The best free SaaS base for GenAI, LLM, and other AI Services. Ship your next Generative AI startups in days.](https://github.com/vietanhdev/shipfast)
+
+
+
 * [ | Lessons learned in 35 years of making software | By Jim Grey | Lessons learned in 35 years of making software – Jim Grey](https://dev.jimgrey.net/2024/07/03/lessons-learned-in-35-years-of-making-software/)
 
 
