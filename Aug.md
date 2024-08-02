@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Creating a web API with Lua using Nginx OpenResty | DEV Community | Creating a web API with Lua using Nginx OpenResty - DEV Community](https://dev.to/forkbomb/creating-an-api-with-lua-using-openresty-42mc)
+
+
+
 * [ | about us | knowledge | 100R — about us](https://100r.co/site/about_us.html)
 
 
