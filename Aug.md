@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | { datagubbe } | The Effect of CRTs on Pixel Art | The Effect of CRTs on Pixel Art | datagubbe.se](https://www.datagubbe.se/crt/)
+
+
+
 * [An implementation of Shazam's song matching algorithm. | Global navigation | Navigation Menu | cgzirim/not-shazam: An implementation of Shazam's song matching algorithm.](https://github.com/cgzirim/not-shazam)
 
 
