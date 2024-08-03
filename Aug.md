@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [TTS Whisper with Medusa heads | Global navigation | Navigation Menu | aiola-lab/whisper-medusa: Whisper with Medusa heads](https://github.com/aiola-lab/whisper-medusa?tab=readme-ov-file) [[AI]]
+
+
+
 * [ | Tindie | What you get: | HackberryPi Cyberdeck Handheld with BBQ10 Keyboard from ZitaoTech on Tindie](https://www.tindie.com/products/zitaotech/hackberrypi-cyberdeck-handheld-with-bbq10-keyboard/)
 
 
