@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Tindie | What you get: | HackberryPi Cyberdeck Handheld with BBQ10 Keyboard from ZitaoTech on Tindie](https://www.tindie.com/products/zitaotech/hackberrypi-cyberdeck-handheld-with-bbq10-keyboard/)
+
+
+
 * [ | Delay of gratification and adult outcomes: The Marshmallow Test does not reliably predict adult functioning | References | Delay of gratification and adult outcomes: The Marshmallow Test does not reliably predict adult functioning - Sperber - Child Development - Wiley Online Library](https://srcd.onlinelibrary.wiley.com/doi/10.1111/cdev.14129)
 
 
