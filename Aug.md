@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | 2 Answers | boot loop - Fixing a kindle fire X43Z60 - Android Enthusiasts Stack Exchange](https://android.stackexchange.com/questions/209507/fixing-a-kindle-fire-x43z60)
+
+
+
 * [ |  | 354 komentarze | (1) COMPLETE GUIDE To Installing Android 7 To Kindle | Tutorial | Kindle Fire HD 7 | RC Films - YouTube](https://www.youtube.com/watch?v=21b5Fl-FEaE)
 
 
