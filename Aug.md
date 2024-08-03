@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | 354 komentarze | (1) COMPLETE GUIDE To Installing Android 7 To Kindle | Tutorial | Kindle Fire HD 7 | RC Films - YouTube](https://www.youtube.com/watch?v=21b5Fl-FEaE)
+
+
+
 * [ | KFHD System.img Restore Tool- Updated links 5/15/14 |  | KFHD System.img Restore Tool- Updated links 5/15/14 | XDA Forums](https://xdaforums.com/t/kfhd-system-img-restore-tool-updated-links-5-15-14.1951254/)
 
 
