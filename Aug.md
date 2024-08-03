@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Delay of gratification and adult outcomes: The Marshmallow Test does not reliably predict adult functioning | References | Delay of gratification and adult outcomes: The Marshmallow Test does not reliably predict adult functioning - Sperber - Child Development - Wiley Online Library](https://srcd.onlinelibrary.wiley.com/doi/10.1111/cdev.14129)
+
+
+
 * [Peer-to-peer HTTP over WebRTC. | Global navigation | Navigation Menu | ambianic/peerfetch: Peer-to-peer HTTP over WebRTC.](https://github.com/ambianic/peerfetch)
 
 
