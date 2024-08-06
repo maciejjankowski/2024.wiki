@@ -1,6 +1,8 @@
 worth checking:
 
-
+* [DIY audio, self-taught, self-executed, self-exiled multi-media artist](http://www.anti-theory.com/bio/)
+* [Using your Kindle as an e-ink monitor · GitHub](https://gist.github.com/adtac/eb639d3c707b55a28f0ee9a420aa7e0c)
+* FarmBot | Open-Source CNC Farming
 * [Anyone able to root Boox Palma? - MobileRead Forums](https://www.mobileread.com/forums/showthread.php?p=4404189)
 * [Jak wygląda ADHD u osób dorosłych? - Centrum Nowa | psychoterapia](https://www.centrumnowa.pl/jak-wyglada-adhd-u-osob-doroslych/)
 * [Beyond Clean Code | Tobeva Software](https://tobeva.com/articles/beyond/)
