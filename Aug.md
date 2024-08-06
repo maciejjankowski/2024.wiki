@@ -1,5 +1,29 @@
 worth checking:
 
+
+* [Anyone able to root Boox Palma? - MobileRead Forums](https://www.mobileread.com/forums/showthread.php?p=4404189)
+* [Jak wygląda ADHD u osób dorosłych? - Centrum Nowa | psychoterapia](https://www.centrumnowa.pl/jak-wyglada-adhd-u-osob-doroslych/)
+* [Beyond Clean Code | Tobeva Software](https://tobeva.com/articles/beyond/)
+* [Game AI Pro](https://www.gameaipro.com/)
+* [Aphex Twin gave us a peek inside a 90s classic. Here's what we learned. - CDM Create Digital Music](https://cdm.link/2017/07/aphex-twin-gave-us-peek-inside-90s-classic-heres-learned/)
+* [Using DORA metrics to coach teams | Zarar's blog](https://zarar.dev/using-dora-metrics-to-coach-teams/)
+* [Lissy93/web-check: 🕵️‍♂️ All-in-one OSINT tool for analysing any website](https://github.com/Lissy93/web-check)
+* [My favorite fractals I've made so far with Video Feedback Device & remote fishes (shorter version) - YouTube](https://www.youtube.com/watch?v=KqHgCx4Lk_w)
+* [M8Docs/docs/M8HeadlessSetup.md at main · Dirtywave/M8Docs](https://github.com/DirtyWave/M8Docs/blob/main/docs/M8HeadlessSetup.md)
+* [Nunomo Qun Mk2 | MUSIC STORE professional](https://www.musicstore.com/pl_PL/PLN/Nunomo-Qun-Mk2/art-SYN0008390-000?campaign=GShopping/PL&ProgramUUID=8ZbAqJar8cAAAAFlQFpyjI.B&gad_source=1&gbraid=0AAAAAqbWfoW41jKrLcCplYKZX7ijejwcc&gclid=Cj0KCQjwtZK1BhDuARIsAAy2VztVPfDASorA0txsUJOHQF3fgx4rdYLR9ouWIo_7HJDt5UhAUzRLH5saAj4CEALw_wcB)
+* [GregorD1A1/Clean-Coder-AI: Hire an AI junior developer](https://github.com/GregorD1A1/Clean-Coder-AI)
+* [Ask HN: Best way to learn robotics with a 10 year old? | Hacker News](https://news.ycombinator.com/item?id=41070703)
+* [Haystack](https://haystackeditor.com/)
+* [Introduction · Reverse Engineering](https://0xinfection.github.io/reversing/)
+* [Avalanche Academy](https://academy.avax.network/)
+* [ultralytics/ultralytics: NEW - YOLOv8 🚀 in PyTorch > ONNX > OpenVINO > CoreML > TFLite](https://github.com/ultralytics/ultralytics)
+* [Whisper - a mlx-community Collection](https://huggingface.co/collections/mlx-community/whisper-663256f9964fbb1177db93dc)
+* [stabilityai/stable-video-diffusion-img2vid · Hugging Face](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid)
+* [Indie Makers](https://www.skool.com/indiemakers/about)
+* [Free tools to build a successful startup - Indie Hackers](https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41)
+* [TensorFlow models on the Edge TPU | Coral](https://coral.ai/docs/edgetpu/models-intro/#compatibility-overview)
+* [Ask HN: How to Be a Good Technical Lead? | Hacker News](https://news.ycombinator.com/item?id=10395046)
+
 * [ | After Babel | What is Community? | The Upstream Cause of the Youth Mental Health Crisis is the Loss of Community](https://www.afterbabel.com/p/the-upstream-cause-of-the-youth-mental)
 
 
