@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | After Babel | What is Community? | The Upstream Cause of the Youth Mental Health Crisis is the Loss of Community](https://www.afterbabel.com/p/the-upstream-cause-of-the-youth-mental)
 
 
 * [TTS Whisper with Medusa heads | Global navigation | Navigation Menu | aiola-lab/whisper-medusa: Whisper with Medusa heads](https://github.com/aiola-lab/whisper-medusa?tab=readme-ov-file) [[AI]]
