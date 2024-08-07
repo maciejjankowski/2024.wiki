@@ -1,5 +1,6 @@
 worth checking:
 
+* [ | Primitive Recursive Functions For A Working ProgrammerAug 1, 2024 | Part I: TL;DR | Primitive Recursive Functions For A Working Programmer](https://matklad.github.io/2024/08/01/primitive-recursive-functions.html)
 * [DIY audio, self-taught, self-executed, self-exiled multi-media artist](http://www.anti-theory.com/bio/)
 * [Using your Kindle as an e-ink monitor · GitHub](https://gist.github.com/adtac/eb639d3c707b55a28f0ee9a420aa7e0c)
 * FarmBot | Open-Source CNC Farming
