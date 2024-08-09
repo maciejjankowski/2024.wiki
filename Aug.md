@@ -3,7 +3,7 @@ worth checking:
 
 
 * [ |  | We Care About Your Privacy | (4) How can I install and run the Android operating system on my Kindle Fire (2012 release; not an HD)? - Quora](https://www.quora.com/How-can-I-install-and-run-the-Android-operating-system-on-my-Kindle-Fire-2012-release-not-an-HD)
-[[kindle]]
+[[kindle]] [[Gear]]
 
 
 * [ | CABLES](https://cables.gl/standalone)
@@ -19,7 +19,7 @@ Enterprise-grade ISO20022 Infrastructure | Request a feature you would like to s
 
 
 
-* [ | Operates the Koala Sampler app from the SP-404MK2 |  | Operates the Koala Sampler app from the SP-404MK2](https://static.roland.com/manuals/sp-404mk2_v4_koala_sampler/eng/164266033.html) ## [[Audio Gear]]
+* [ | Operates the Koala Sampler app from the SP-404MK2 |  | Operates the Koala Sampler app from the SP-404MK2](https://static.roland.com/manuals/sp-404mk2_v4_koala_sampler/eng/164266033.html) ## [[Audio Gear]] [[Gear]]
 * [ | LISP'S GRANDFATHER PARADOX | FOOTNOTES: | Lisp's grandfather paradox](https://danielsz.github.io/20240718T060528--lisps-grandfather-paradox__clojure_lisp_scheme.html)
 * [ | Primitive Recursive Functions For A Working ProgrammerAug 1, 2024 | Part I: TL;DR | Primitive Recursive Functions For A Working Programmer](https://matklad.github.io/2024/08/01/primitive-recursive-functions.html)
 * [DIY audio, self-taught, self-executed, self-exiled multi-media artist](http://www.anti-theory.com/bio/)
