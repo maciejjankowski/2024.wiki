@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Modern Commerce with Next.js and Stripe as the backend. | Global navigation | Navigation Menu | yournextstore/yournextstore: Modern Commerce with Next.js and Stripe as the backend.](https://github.com/yournextstore/yournextstore)
+
+
+
 * [real time face swap and one-click video deepfake with only a single image (uncensored) | Global navigation | Navigation Menu | hacksider/Deep-Live-Cam: real time face swap and one-click video deepfake with only a single image (uncensored)](https://github.com/hacksider/Deep-Live-Cam)
 
 
