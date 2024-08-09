@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | oTranscribe |  | oTranscribe](https://otranscribe.com/)
+
+
+
 * [ | Operates the Koala Sampler app from the SP-404MK2 |  | Operates the Koala Sampler app from the SP-404MK2](https://static.roland.com/manuals/sp-404mk2_v4_koala_sampler/eng/164266033.html) ## [[Audio Gear]]
 * [ | LISP'S GRANDFATHER PARADOX | FOOTNOTES: | Lisp's grandfather paradox](https://danielsz.github.io/20240718T060528--lisps-grandfather-paradox__clojure_lisp_scheme.html)
 * [ | Primitive Recursive Functions For A Working ProgrammerAug 1, 2024 | Part I: TL;DR | Primitive Recursive Functions For A Working Programmer](https://matklad.github.io/2024/08/01/primitive-recursive-functions.html)
