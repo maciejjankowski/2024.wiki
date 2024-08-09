@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | We Care About Your Privacy | (4) How can I install and run the Android operating system on my Kindle Fire (2012 release; not an HD)? - Quora](https://www.quora.com/How-can-I-install-and-run-the-Android-operating-system-on-my-Kindle-Fire-2012-release-not-an-HD)
+[[kindle]]
+
+
 * [ | CABLES](https://cables.gl/standalone)
 
 
