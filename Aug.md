@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [ | create | Open source: peek under the hood | Standalone](https://cables.gl/standalone)
+* [ | CABLES](https://cables.gl/standalone)
 
 
 
