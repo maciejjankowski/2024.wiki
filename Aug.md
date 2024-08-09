@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [real time face swap and one-click video deepfake with only a single image (uncensored) | Global navigation | Navigation Menu | hacksider/Deep-Live-Cam: real time face swap and one-click video deepfake with only a single image (uncensored)](https://github.com/hacksider/Deep-Live-Cam)
+
+
+
 * [ |  | We Care About Your Privacy | (4) How can I install and run the Android operating system on my Kindle Fire (2012 release; not an HD)? - Quora](https://www.quora.com/How-can-I-install-and-run-the-Android-operating-system-on-my-Kindle-Fire-2012-release-not-an-HD)
 [[kindle]] [[Gear]]
 
