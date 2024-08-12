@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | KnitScape](https://depts.washington.edu/machines/projects/knitscape/)
+
+
+
 * [buildware.ai | Global navigation | Navigation Menu | mckaywrigley/buildware-ai](https://github.com/mckaywrigley/buildware-ai?tab=readme-ov-file)
 
 
