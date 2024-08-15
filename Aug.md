@@ -1,6 +1,19 @@
 worth checking:
 
 
+
+* [ |  | Rozdziały
+      
+    
+  
+  
+  
+  
+  
+  
+  Wyświetl wszystkie | (1) Every React Concept Explained in 12 Minutes - YouTube](https://www.youtube.com/watch?v=wIyHSOugGGw)
+
+
 * [Guide To GNU Coreutils Robert Elder's ](https://blog.robertelder.org/gnu-coreutils-package-guide/)
 * [ |  |  | KnitScape](https://depts.washington.edu/machines/projects/knitscape/)
 
