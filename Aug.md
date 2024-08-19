@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | A case for vanilla JSX |  | Vanilla JSX](https://vanillajsx.com/)
+
+
+
 * [ | Ditch the Sim Rig! Use Your Car Instead | Background | Ditch the Sim Rig! Use Your Car Instead](https://outlandnish.com/hacks/ditch-the-sim-rig-use-your-car-instead/)
 
 
