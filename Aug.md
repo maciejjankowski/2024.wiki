@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Ditch the Sim Rig! Use Your Car Instead | Background | Ditch the Sim Rig! Use Your Car Instead](https://outlandnish.com/hacks/ditch-the-sim-rig-use-your-car-instead/)
+
+
+
 * [ | R&D Reflections | Create your profile | Brainwaves on a Budget - by Geoff Lord - R&D Reflections](https://geofflord.substack.com/p/brainwaves-on-a-budget)
 
 
