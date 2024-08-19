@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | R&D Reflections | Create your profile | Brainwaves on a Budget - by Geoff Lord - R&D Reflections](https://geofflord.substack.com/p/brainwaves-on-a-budget)
+
+
+
 * [very React Concept Explained in 12 Minutes - YouTube](https://www.youtube.com/watch?v=wIyHSOugGGw)
 
 
