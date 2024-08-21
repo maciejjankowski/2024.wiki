@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | An underrated software engineering interview question |  | An underrated software engineering interview question – Jake Zimmerman](https://blog.jez.io/bugsquash/)
+
+
+
 * [Get ready to ace your ReactJS job interview with our top questions for 2024. From beginners to experienced developers, we've got you covered. 🚀 Worth to Star? ⭐ Checkout out the YouTube channel for similar content -> https://www.youtube.com/@codinn-dot-dev | Global navigation | Navigation Menu | Vasu7389/ReactJs-Interview-Question: Get ready to ace your ReactJS job interview with our top questions for 2024. From beginners to experienced developers, we've got you covered. 🚀 Worth to Star? ⭐ Checkout out the YouTube channel for similar content -> https://www.youtube.com/@codinn-dot-dev](https://github.com/Vasu7389/ReactJs-Interview-Question?tab=readme-ov-file#1-how-does-react-work)
 
 
