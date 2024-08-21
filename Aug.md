@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Browse a cleaner web! | FAQ | 12ft](https://12ft.io/)
+
+
+
 * [My own custom 12ft.io replacement | Global navigation | Navigation Menu | wasi-master/13ft: My own custom 12ft.io replacement](https://github.com/wasi-master/13ft?tab=readme-ov-file)
 
 
