@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [🧩 The Browser Extension Framework | Global navigation | Navigation Menu | PlasmoHQ/plasmo: 🧩 The Browser Extension Framework](https://github.com/PlasmoHQ/plasmo)
+
+
+
 * [ | A case for vanilla JSX |  | Vanilla JSX](https://vanillajsx.com/)
 
 
