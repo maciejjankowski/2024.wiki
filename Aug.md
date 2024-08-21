@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [USB input remapping dongle | Global navigation | Navigation Menu | jfedor2/hid-remapper: USB input remapping dongle](https://github.com/jfedor2/hid-remapper)
+
+
+
 * [TypeScript notebook for rapid prototyping | Global navigation | Navigation Menu | srcbookdev/srcbook: TypeScript notebook for rapid prototyping](https://github.com/srcbookdev/srcbook)
 
 
