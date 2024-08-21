@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Cucumber in Cypress: A step by step guide | My thoughts on using Cucumber | Cucumber in Cypress: A step by step guide Filip Hric](https://filiphric.com/cucumber-in-cypress-a-step-by-step-guide)
+
+
+
 * [ | Browse a cleaner web! | FAQ | 12ft](https://12ft.io/)
 
 
