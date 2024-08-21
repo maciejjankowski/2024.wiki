@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [TypeScript notebook for rapid prototyping | Global navigation | Navigation Menu | srcbookdev/srcbook: TypeScript notebook for rapid prototyping](https://github.com/srcbookdev/srcbook)
+
+
+
 * [🧩 The Browser Extension Framework | Global navigation | Navigation Menu | PlasmoHQ/plasmo: 🧩 The Browser Extension Framework](https://github.com/PlasmoHQ/plasmo)
 
 
