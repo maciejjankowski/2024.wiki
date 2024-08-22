@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 18 Cognitive Bias Examples Show Why Mental Mistakes Get Made | Visual Capitalist | 18 Cognitive Bias Examples Show Why Mental Mistakes Get Made](https://www.visualcapitalist.com/18-cognitive-bias-examples-mental-mistakes/)
+
+
+
 * [No description, website, or topics provided. | Global navigation | Navigation Menu | AlexanderKoch-Koch/low_cost_robot](https://github.com/AlexanderKoch-Koch/low_cost_robot?tab=readme-ov-file)
 
 
