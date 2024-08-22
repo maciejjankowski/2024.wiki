@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Its a live | Primary navigation | Stavros Korokithakis / Its a live · GitLab](https://gitlab.com/stavros/itsalive)
+
+
+
 * [ | 18 Cognitive Bias Examples Show Why Mental Mistakes Get Made | Visual Capitalist | 18 Cognitive Bias Examples Show Why Mental Mistakes Get Made](https://www.visualcapitalist.com/18-cognitive-bias-examples-mental-mistakes/)
 
 
