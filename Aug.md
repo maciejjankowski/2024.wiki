@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | What I Learned Selling A Software Business | A Brief Background on BCC | What I Learned Selling Bingo Card Creator](https://training.kalzumeus.com/newsletters/archive/selling_software_business)
+
+
+
 * [ | Economics > General Economics | The Accessibility Forum is back! | [2408.07710] Uniqueness Bias: Why It Matters, How to Curb It](https://arxiv.org/abs/2408.07710)
 
 
