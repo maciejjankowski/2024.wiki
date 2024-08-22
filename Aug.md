@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Economics > General Economics | The Accessibility Forum is back! | [2408.07710] Uniqueness Bias: Why It Matters, How to Curb It](https://arxiv.org/abs/2408.07710)
+
+
+
 * [Easiest setup for replacing AdBlock which is a memory hog with MUCH lighter setup based on privoxy. | Global navigation | Navigation Menu | maciejjankowski/adblock-meets-privoxy-miniweb: Easiest setup for replacing AdBlock which is a memory hog with MUCH lighter setup based on privoxy.](https://github.com/maciejjankowski/adblock-meets-privoxy-miniweb)
 
 
