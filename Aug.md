@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Decision Hygiene Checklist: Mastering Unbiased Leadership Decisions | Introduction | Decision Hygiene Checklist | The Leadership Effect](https://leadershipeffect.com.au/decision-hygiene-checklist/#)
+[[mgmt]]
+
+
 * [ | An underrated software engineering interview question |  | An underrated software engineering interview question – Jake Zimmerman](https://blog.jez.io/bugsquash/)
 
 
