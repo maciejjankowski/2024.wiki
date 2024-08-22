@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Easiest setup for replacing AdBlock which is a memory hog with MUCH lighter setup based on privoxy. | Global navigation | Navigation Menu | maciejjankowski/adblock-meets-privoxy-miniweb: Easiest setup for replacing AdBlock which is a memory hog with MUCH lighter setup based on privoxy.](https://github.com/maciejjankowski/adblock-meets-privoxy-miniweb)
+
+
+
 * [ | Privoxy - Home Page |  | Privoxy - Home Page](http://www.privoxy.org/)
 
 
