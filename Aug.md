@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Simon Willison’s Weblog | Claude’s API now supports CORS requests, enabling client-side applications | Claude’s API now supports CORS requests, enabling client-side applications](https://simonwillison.net/2024/Aug/23/anthropic-dangerous-direct-browser-access/)
+
+
+
 * [ | Welcome to TextBundle.org! | Supporting Apps | Welcome to TextBundle.org!](http://textbundle.org/)
 
 
