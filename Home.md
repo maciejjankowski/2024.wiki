@@ -5,9 +5,15 @@ Welcome to the 2024 wiki!
 * [gantt](https://plan.tomsplanner.com/#doc=DUwGlLRMjbXTNoozmtNF)
 
 ## Tools
+
 * [merlin](https://www.getmerlin.in/pl/chat)
 * [afforai](https://afforai.com/app)
 * [pickaxe](https://studio.pickaxeproject.com/)
+* [Alphana](https://app.alphana.ai/dashboard/allApps)
+* [unifire](https://app.unifire.ai/dashboard/overview)
+* [puppetry](https://www.puppetry.com/studio/animator)
+* [sendfox](https://sendfox.com/dashboard/automations/)
+* [databar](https://databar.ai/)
 
 * [app to fight depression](https://wuju.app/#!/topics/intro)
 * [job is done](https://jobs-done.vercel.app/)
