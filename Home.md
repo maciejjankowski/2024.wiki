@@ -15,6 +15,8 @@ Welcome to the 2024 wiki!
 * [sendfox](https://sendfox.com/dashboard/automations/)
 * [databar](https://databar.ai/)
 
+
+## Other tools
 * [app to fight depression](https://wuju.app/#!/topics/intro)
 * [job is done](https://jobs-done.vercel.app/)
 * [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
