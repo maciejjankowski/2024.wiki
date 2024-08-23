@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 7-hour battery life | powered by dual 8000mah batteries -- take your pi5 anywhere. | pilet](https://soulscircuit.com/pilet#followSection)
+
+
+
 * [ | Simon Willison’s Weblog | Claude’s API now supports CORS requests, enabling client-side applications | Claude’s API now supports CORS requests, enabling client-side applications](https://simonwillison.net/2024/Aug/23/anthropic-dangerous-direct-browser-access/)
 
 
