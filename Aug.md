@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Build, re(use) and share your own JavaScript plugins that effortlessly match your website's style. 🌟 Star to support our work! | Global navigation | Navigation Menu | webcrumbs-community/webcrumbs: Build, re(use) and share your own JavaScript plugins that effortlessly match your website's style. 🌟 Star to support our work!](https://github.com/webcrumbs-community/webcrumbs)
+
+
+
 * [ | 7-hour battery life | powered by dual 8000mah batteries -- take your pi5 anywhere. | pilet](https://soulscircuit.com/pilet#followSection)
 
 
