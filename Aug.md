@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Vega – A Visualization Grammar |  | A Visualization Grammar | Vega](https://vega.github.io/vega/)
+
+
+
 * [ build and run a Mamba model in TensorRT-LLM on a single GPU](https://github.com/NVIDIA/TensorRT-LLM/tree/main/examples/mamba)
 
 * [ | How to Build Anything Extremely Quickly | 12 thoughts on “How to Build Anything Extremely Quickly” | How to Build Anything Extremely Quickly - Learn How To Learn](https://learnhowtolearn.org/how-to-build-extremely-quickly/)
