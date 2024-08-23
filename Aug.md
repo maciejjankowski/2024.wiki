@@ -1,5 +1,9 @@
 worth checking:
 
+
+
+* [ | Global navigation | Navigation Menu | TensorRT-LLM/examples/mamba at main · NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/tree/main/examples/mamba)
+
 * [ | How to Build Anything Extremely Quickly | 12 thoughts on “How to Build Anything Extremely Quickly” | How to Build Anything Extremely Quickly - Learn How To Learn](https://learnhowtolearn.org/how-to-build-extremely-quickly/)
 
 * [The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows. | Global navigation | Navigation Menu | n8n-io/self-hosted-ai-starter-kit: The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows.](https://github.com/n8n-io/self-hosted-ai-starter-kit)
