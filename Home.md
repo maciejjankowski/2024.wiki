@@ -5,6 +5,10 @@ Welcome to the 2024 wiki!
 * [gantt](https://plan.tomsplanner.com/#doc=DUwGlLRMjbXTNoozmtNF)
 
 ## Tools
+* [merlin](https://www.getmerlin.in/pl/chat)
+* [afforai](https://afforai.com/app)
+* [pickaxe](https://studio.pickaxeproject.com/)
+
 * [app to fight depression](https://wuju.app/#!/topics/intro)
 * [job is done](https://jobs-done.vercel.app/)
 * [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
