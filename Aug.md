@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | 7 Key Steps in Lessons Learned in Project Management | What Are the Lessons Learned in Project Management? | 7 Key Steps in Lessons Learned in Project Management · Blog · ActiveCollab](https://activecollab.com/blog/project-management/lessons-learned)
+
+
+
 * [ | I asked 100 devs they aren't shipping faster. Here's what I learned. | Codebase | I asked 100 devs they aren't shipping faster. Here's what I learned. | Greptile Blog](https://www.greptile.com/blog/100-devs)
 
 
