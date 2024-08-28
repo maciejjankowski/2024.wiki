@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Lessons learned in 35 years of making software | By Jim Grey | Lessons learned in 35 years of making software – Jim Grey](https://dev.jimgrey.net/2024/07/03/lessons-learned-in-35-years-of-making-software/)
+
+
+
 * [ | 7 Key Steps in Lessons Learned in Project Management | What Are the Lessons Learned in Project Management? | 7 Key Steps in Lessons Learned in Project Management · Blog · ActiveCollab](https://activecollab.com/blog/project-management/lessons-learned)
 
 
