@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | I asked 100 devs they aren't shipping faster. Here's what I learned. | Codebase | I asked 100 devs they aren't shipping faster. Here's what I learned. | Greptile Blog](https://www.greptile.com/blog/100-devs)
+
+
+
 * [Build, re(use) and share your own JavaScript plugins that effortlessly match your website's style. 🌟 Star to support our work! | Global navigation | Navigation Menu | webcrumbs-community/webcrumbs: Build, re(use) and share your own JavaScript plugins that effortlessly match your website's style. 🌟 Star to support our work!](https://github.com/webcrumbs-community/webcrumbs)
 
 
