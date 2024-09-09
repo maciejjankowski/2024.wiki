@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Aider is AI pair programming in your terminal | Getting started | Home | aider](https://aider.chat/)
+
+
+
 * [ |  |  | Chromatone | Chromatone.center](https://chromatone.center/)
 
 
