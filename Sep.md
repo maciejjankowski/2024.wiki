@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Citizen DJ | Select a collection to start | Citizen DJ / Homepage](https://citizen-dj.labs.loc.gov/)
+
+
+
 * [ | Aider is AI pair programming in your terminal | Getting started | Home | aider](https://aider.chat/)
 
 
