@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Trickster Dev |  | Lesser known parts of Python standard library – Trickster Dev](https://www.trickster.dev/post/lesser-known-parts-of-python-standard-library/)
+
+
+
 * [ |  |  | Ask HN: How do you organize work as a solo developer? | Hacker News](https://news.ycombinator.com/item?id=41473997)
 
 
