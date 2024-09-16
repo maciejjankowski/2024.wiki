@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Diary of an Engineering Manager | Create your profile | What I Gave Up To Become An Engineering Manager](https://emdiary.substack.com/p/what-i-gave-up-to-become-an-em)
+
+
+
 * [ | Trickster Dev |  | Lesser known parts of Python standard library – Trickster Dev](https://www.trickster.dev/post/lesser-known-parts-of-python-standard-library/)
 
 
