@@ -2,6 +2,19 @@ worth checking:
 
 
 
+* [ |  | Rozdziały
+      
+    
+  
+  
+  
+  
+  
+  
+  Wyświetl wszystkie | (9) Shadow work: “do this for 30d, you will become unrecognizable” - YouTube](https://www.youtube.com/watch?v=Ti006L8Qcek)
+
+
+
 * [ |  | 6755 komentarzy | (9) "Your Behaviour Won't Be The Same" | Dr. Andrew Huberman (Stanford Neuroscientist) - YouTube](https://www.youtube.com/watch?v=xZVw-9ThmSM&list=WL&index=14&t=20s)
 
 
