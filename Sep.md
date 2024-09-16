@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  | 6755 komentarzy | (9) "Your Behaviour Won't Be The Same" | Dr. Andrew Huberman (Stanford Neuroscientist) - YouTube](https://www.youtube.com/watch?v=xZVw-9ThmSM&list=WL&index=14&t=20s)
+
+
+
 * [ | Diary of an Engineering Manager | Create your profile | What I Gave Up To Become An Engineering Manager](https://emdiary.substack.com/p/what-i-gave-up-to-become-an-em)
 
 
