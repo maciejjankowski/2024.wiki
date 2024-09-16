@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Ask HN: How do you organize work as a solo developer? | Hacker News](https://news.ycombinator.com/item?id=41473997)
+
+
+
 * [ | Aider is AI pair programming in your terminal | Getting started | Home | aider](https://aider.chat/)
 
 
