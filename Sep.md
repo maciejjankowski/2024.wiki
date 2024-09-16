@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Aider is AI pair programming in your terminal | Getting started | Home | aider](https://aider.chat/)
+
+
+
 * [ |  |  | Yi-Coder: A Small but Mighty LLM for Code | Hacker News](https://news.ycombinator.com/item?id=41453237)
 
 
