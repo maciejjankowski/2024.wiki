@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ |  |  | Yi-Coder: A Small but Mighty LLM for Code | Hacker News](https://news.ycombinator.com/item?id=41453237)
+
+
+
 * [ | Citizen DJ | Select a collection to start | Citizen DJ / Homepage](https://citizen-dj.labs.loc.gov/)
 
 
