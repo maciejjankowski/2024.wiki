@@ -2,6 +2,9 @@ worth checking:
 
 
 
+
+* [ | I asked 100 devs they aren't shipping faster. Here's what I learned. | Codebase | I asked 100 devs they aren't shipping faster. Here's what I learned. | Greptile Blog](https://www.greptile.com/blog/100-devs)
+
 * [ |  | Rozdziały
       
     
