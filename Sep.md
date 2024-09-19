@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How to tame evil dependencies |  | How to tame evil dependencies | Thoughtworks](https://www.thoughtworks.com/insights/articles/how-to-tame-evil-dependencies)
+
+
+
 
 * [ | I asked 100 devs they aren't shipping faster. Here's what I learned. | Codebase | I asked 100 devs they aren't shipping faster. Here's what I learned. | Greptile Blog](https://www.greptile.com/blog/100-devs)
 
