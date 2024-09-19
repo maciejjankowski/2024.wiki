@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Simon Willison’s Weblog | Recent articles | How to succeed in MrBeast production (leaked PDF)](https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/)
+
+
+
 * [ | How to tame evil dependencies |  | How to tame evil dependencies | Thoughtworks](https://www.thoughtworks.com/insights/articles/how-to-tame-evil-dependencies)
 
 
