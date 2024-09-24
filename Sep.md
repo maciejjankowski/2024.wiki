@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | How to Build Anything Extremely Quickly | 12 thoughts on “How to Build Anything Extremely Quickly” | How to Build Anything Extremely Quickly - Learn How To Learn](https://learnhowtolearn.org/how-to-build-extremely-quickly/)
+
+
+
 * [ | Simon Willison’s Weblog | Recent articles | How to succeed in MrBeast production (leaked PDF)](https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/)
 
 
