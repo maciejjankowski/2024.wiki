@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Welcome to Edmigo! |  | Edmigo](https://www.edmigo.in/login)
+
+
+
 * [ | Download |  | Download - Ryujinx](https://ryujinx-emulator.com/download/)
 
 
