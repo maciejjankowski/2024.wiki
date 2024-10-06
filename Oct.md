@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Stay Current with Modern Full-Stack Courses for Professional Web Developers | Learn the skills you and your team need to build real-world business focused professional web applications. | Pricing | egghead.io](https://egghead.io/pricing)
+
+
+
 * [ | Welcome to Edmigo! |  | Edmigo](https://www.edmigo.in/login)
 
 
