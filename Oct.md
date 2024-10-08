@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [With one command, create a natural-sounding audiobook from a variety of input formats (epub, mobi, txt, PDF, HTML and more!) | Global navigation | Navigation Menu | C-Loftus/QuickPiperAudiobook: With one command, create a natural-sounding audiobook from a variety of input formats (epub, mobi, txt, PDF, HTML and more!)](https://github.com/C-Loftus/QuickPiperAudiobook)
+
+
+
 * [ | ServerlessAI | How it works | ServerlessAI | ServerlessAI](https://serverlessai.dev/)
 
 
