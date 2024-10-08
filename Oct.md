@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | ServerlessAI | How it works | ServerlessAI | ServerlessAI](https://serverlessai.dev/)
+
+
+
 * [OpenCV+YOLO+LLAVA powered video surveillance system | Global navigation | Navigation Menu | PsyChip/machina: OpenCV+YOLO+LLAVA powered video surveillance system](https://github.com/PsyChip/machina)
 
 
