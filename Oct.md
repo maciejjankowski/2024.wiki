@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [LongWriter: Unleashing 10,000+ Word Generation from Long Context LLMs | Global navigation | Navigation Menu | THUDM/LongWriter: LongWriter: Unleashing 10,000+ Word Generation from Long Context LLMs](https://github.com/THUDM/LongWriter)
+
+
+
 * [With one command, create a natural-sounding audiobook from a variety of input formats (epub, mobi, txt, PDF, HTML and more!) | Global navigation | Navigation Menu | C-Loftus/QuickPiperAudiobook: With one command, create a natural-sounding audiobook from a variety of input formats (epub, mobi, txt, PDF, HTML and more!)](https://github.com/C-Loftus/QuickPiperAudiobook)
 
 
