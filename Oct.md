@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [OpenCV+YOLO+LLAVA powered video surveillance system | Global navigation | Navigation Menu | PsyChip/machina: OpenCV+YOLO+LLAVA powered video surveillance system](https://github.com/PsyChip/machina)
+
+
+
 * [ | Stay Current with Modern Full-Stack Courses for Professional Web Developers | Learn the skills you and your team need to build real-world business focused professional web applications. | Pricing | egghead.io](https://egghead.io/pricing)
 
 
