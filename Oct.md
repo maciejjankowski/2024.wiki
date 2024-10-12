@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [A virtual monitor for screen sharing | Global navigation | Navigation Menu | Stengo/DeskPad: A virtual monitor for screen sharing](https://github.com/Stengo/DeskPad)
+
+
+
 * [LongWriter: Unleashing 10,000+ Word Generation from Long Context LLMs | Global navigation | Navigation Menu | THUDM/LongWriter: LongWriter: Unleashing 10,000+ Word Generation from Long Context LLMs](https://github.com/THUDM/LongWriter)
 
 
