@@ -2,6 +2,12 @@ worth checking:
 
 
 
+* [ | The Easiest Way
+to Launch Your
+Online Store | Create in minutes, | Bazaari - The Easiest Way to Launch Your Online Store](https://bazaari.io/)
+
+
+
 * [ | HACKADAY | 18 THOUGHTS ON “HOW TO MAKE CONDUCTIVE TIN OXIDE COATINGS ON GLASS” | How To Make Conductive Tin Oxide Coatings On Glass | Hackaday](https://hackaday.com/2024/10/11/how-to-make-conductive-tin-oxide-coatings-on-glass/)
 
 
