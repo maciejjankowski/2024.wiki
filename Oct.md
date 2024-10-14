@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [NanoGPT (124M) quality in 2.67B tokens | Global navigation | Navigation Menu | KellerJordan/modded-nanogpt: NanoGPT (124M) quality in 2.67B tokens](https://github.com/KellerJordan/modded-nanogpt)
+
+
+
 * [Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion) | Global navigation | Navigation Menu | hcengineering/platform: Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)](https://github.com/hcengineering/platform)
 
 
