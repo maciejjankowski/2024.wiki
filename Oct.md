@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Omni SenseVoice: High-Speed Speech Recognition with words timestamps 🗣️🎯 | Global navigation | Navigation Menu | lifeiteng/OmniSenseVoice: Omni SenseVoice: High-Speed Speech Recognition with words timestamps 🗣️🎯](https://github.com/lifeiteng/OmniSenseVoice)
+
+
+
 * [NanoGPT (124M) quality in 2.67B tokens | Global navigation | Navigation Menu | KellerJordan/modded-nanogpt: NanoGPT (124M) quality in 2.67B tokens](https://github.com/KellerJordan/modded-nanogpt)
 
 
