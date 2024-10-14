@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 18 THOUGHTS ON “HOW TO MAKE CONDUCTIVE TIN OXIDE COATINGS ON GLASS” | How To Make Conductive Tin Oxide Coatings On Glass | Hackaday](https://hackaday.com/2024/10/11/how-to-make-conductive-tin-oxide-coatings-on-glass/)
+
+
+
 * [ | HACKADAY | 3 THOUGHTS ON “ALL SYSTEM PROMPTS FOR ANTHROPIC’S CLAUDE, REVEALED” | All System Prompts For Anthropic’s Claude, Revealed | Hackaday](https://hackaday.com/2024/10/12/all-system-prompts-for-anthropics-claude-revealed/#more-727558)
 
 
