@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | HACKADAY | 3 THOUGHTS ON “ALL SYSTEM PROMPTS FOR ANTHROPIC’S CLAUDE, REVEALED” | All System Prompts For Anthropic’s Claude, Revealed | Hackaday](https://hackaday.com/2024/10/12/all-system-prompts-for-anthropics-claude-revealed/#more-727558)
+
+
+
 * [A virtual monitor for screen sharing | Global navigation | Navigation Menu | Stengo/DeskPad: A virtual monitor for screen sharing](https://github.com/Stengo/DeskPad)
 
 
