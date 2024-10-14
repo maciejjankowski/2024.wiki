@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion) | Global navigation | Navigation Menu | hcengineering/platform: Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)](https://github.com/hcengineering/platform)
+
+
+
 * [ | The Easiest Way
 to Launch Your
 Online Store | Create in minutes, | Bazaari - The Easiest Way to Launch Your Online Store](https://bazaari.io/)
