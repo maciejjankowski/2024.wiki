@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Zamba2-7B Highlights |  | Zyphra](https://www.zyphra.com/post/zamba2-7b)
+
+
+
 * [ | Introducing Play 3.0 mini – A lightweight, reliable and cost-efficient Multilingual Text-to-Speech model | Play 3.0 mini is our fastest, most conversational speech model yet | Introducing Play 3.0 Mini - A Lightweight, Reliable And Cost-efficient Multilingual Text-to-Speech Model](https://play.ht/news/introducing-play-3-0-mini/)
 
 
