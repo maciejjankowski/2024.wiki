@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Introducing Play 3.0 mini – A lightweight, reliable and cost-efficient Multilingual Text-to-Speech model | Play 3.0 mini is our fastest, most conversational speech model yet | Introducing Play 3.0 Mini - A Lightweight, Reliable And Cost-efficient Multilingual Text-to-Speech Model](https://play.ht/news/introducing-play-3-0-mini/)
+
+
+
 * [The only fully local production-grade Super SDK that provides a simple, unified, and powerful interface for calling more than 200+ LLMs. | Global navigation | Navigation Menu | adaline/gateway: The only fully local production-grade Super SDK that provides a simple, unified, and powerful interface for calling more than 200+ LLMs.](https://github.com/adaline/gateway)
 
 
