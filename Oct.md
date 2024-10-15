@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The only fully local production-grade Super SDK that provides a simple, unified, and powerful interface for calling more than 200+ LLMs. | Global navigation | Navigation Menu | adaline/gateway: The only fully local production-grade Super SDK that provides a simple, unified, and powerful interface for calling more than 200+ LLMs.](https://github.com/adaline/gateway)
+
+
+
 * [Omni SenseVoice: High-Speed Speech Recognition with words timestamps 🗣️🎯 | Global navigation | Navigation Menu | lifeiteng/OmniSenseVoice: Omni SenseVoice: High-Speed Speech Recognition with words timestamps 🗣️🎯](https://github.com/lifeiteng/OmniSenseVoice)
 
 
