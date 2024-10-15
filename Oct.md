@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ | Reprompt AI | Define your ICP - your Ideal Cofounder Profile | Cofounder Mode - A Tactical Guide to Finding a Cofounder](https://repromptai.com/blog/cofounder-mode-tactical-guide-finding-cofounder)
+
+
+
 * [ | Zamba2-7B Highlights |  | Zyphra](https://www.zyphra.com/post/zamba2-7b)
 
 
