@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [🗜️ Codebase-digest is your AI-friendly codebase packer and analyzer. Features 60+ coding prompts and generates structured overviews with metrics. Ideal for feeding projects to LLMs like GPT-4, Claude, PaLM, and Gemini for code analysis and understanding. | Global navigation | Navigation Menu | kamilstanuch/codebase-digest: 🗜️ Codebase-digest is your AI-friendly codebase packer and analyzer. Features 60+ coding prompts and generates structured overviews with metrics. Ideal for feeding projects to LLMs like GPT-4, Claude, PaLM, and Gemini for code analysis and understanding.](https://github.com/kamilstanuch/codebase-digest?tab=readme-ov-file#usage)
+
+
+
 * [ | Reprompt AI | Define your ICP - your Ideal Cofounder Profile | Cofounder Mode - A Tactical Guide to Finding a Cofounder](https://repromptai.com/blog/cofounder-mode-tactical-guide-finding-cofounder)
 
 
