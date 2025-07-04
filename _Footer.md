@@ -1,4 +1,4 @@
-**[2024](https://github.com/maciejjankowski/2024/wiki)** |
+**[2025](https://github.com/maciejjankowski/2025/wiki)** |
 [2023](https://github.com/maciejjankowski/2023/wiki) |
 [2022](https://github.com/maciejjankowski/2022/wiki) |
 [2021](https://github.com/maciejjankowski/2021/wiki) |
