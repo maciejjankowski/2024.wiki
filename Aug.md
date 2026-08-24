@@ -1,300 +1,128 @@
-worth checking:
+# Aug 2024
+
+97 links - Work 66 · Music 7 · Fun 18 · Life 6
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Programming in Lua (First Edition)](https://www.lua.org/pil/contents.html) - Programming in Lua, first edition, complete online textbook by Lua's creator; read as canonical Lua learning resource.  · [#lua](Index-by-Tag#lua) [#learning](Index-by-Tag#learning) [#book](Index-by-Tag#book)
+* **A** [Adblock Meets Privoxy: Lightweight Ad Blocking](https://github.com/maciejjankowski/adblock-meets-privoxy-miniweb) - MJ's project replacing memory-heavy AdBlock browser extension with lightweight Privoxy-based filtering.  · [#privacy](Index-by-Tag#privacy) [#browser-tools](Index-by-Tag#browser-tools) [#optimization](Index-by-Tag#optimization) · [M](For-Maciek)
+* **A** [How to Build Anything Extremely Quickly](https://learnhowtolearn.org/how-to-build-extremely-quickly/) - Essay on outline speedrunning methodology for building anything 10x faster with recursive outlining.  · [#productivity](Index-by-Tag#productivity) [#development](Index-by-Tag#development) [#methodology](Index-by-Tag#methodology) · [M](For-Maciek)
+* **A** [Claude API CORS Support Enables Client-Side LLM Access](https://simonwillison.net/2024/Aug/23/anthropic-dangerous-direct-browser-access/) - Analysis of Claude API's new CORS support enabling direct browser access to LLM capabilities.  · [#llm-api](Index-by-Tag#llm-api) [#ai-development](Index-by-Tag#ai-development) [#web](Index-by-Tag#web)
+* **A** [Whisper MLX: Speech-to-Text Models](https://huggingface.co/collections/mlx-community/whisper-663256f9964fbb1177db93dc) - Optimized OpenAI Whisper speech recognition models in MLX format for local inference.  · [#speech-recognition](Index-by-Tag#speech-recognition) [#mlx](Index-by-Tag#mlx) [#transcription](Index-by-Tag#transcription)
+* **B** [Flux: Open-Source Text-to-Image Model](https://blog.fal.ai/flux-the-largest-open-sourced-text2img-model-now-available-on-fal/) - Flux is Black Forest Labs' 12B-parameter open-source image model; use to generate creative high-quality images or study SOTA architecture.  · [#text-to-image](Index-by-Tag#text-to-image) [#ai](Index-by-Tag#ai) [#generative-ai](Index-by-Tag#generative-ai)
+* **B** [How Google Handles JavaScript in SEO](https://vercel.com/blog/how-google-handles-javascript-throughout-the-indexing-process) - Google's technical explainer on crawling and indexing JavaScript-heavy sites; read for SEO insights and search behavior understanding.  · [#javascript](Index-by-Tag#javascript) [#seo](Index-by-Tag#seo) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Oscar: Open-Source Contributor Agent](https://go.googlesource.com/oscar/+/refs/heads/master/README.md) - Oscar is an open-source agent framework for automating open-source maintenance; study to understand autonomous contributor agents.  · [#ai-agents](Index-by-Tag#ai-agents) [#open-source](Index-by-Tag#open-source) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [luastatic: Build Standalone Lua Executables](https://github.com/ers35/luastatic) - luastatic builds standalone executables from Lua programs; use to distribute Lua applications without requiring runtime.  · [#lua](Index-by-Tag#lua) [#build-tools](Index-by-Tag#build-tools) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [APIs With Lua](https://github.com/tylerneylon/APIsWithLua) - Sample Lua-C API code demonstrating how to write Lua-based extensions; study to learn embedding and extending Lua.  · [#lua](Index-by-Tag#lua) [#c-api](Index-by-Tag#c-api) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [Pikimov: Free Online Motion Design Editor](https://pikimov.com/) - Pikimov is a free browser-based motion design and video editor without signup; use for quick animated graphics.  · [#video](Index-by-Tag#video) [#animation](Index-by-Tag#animation) [#web-tool](Index-by-Tag#web-tool)
+* **B** [Lapis Models Reference Manual](https://leafo.net/lapis/reference/models.html#class-methods/Model:singular_name) - Lapis reference manual for Lua web framework model definitions; consult when building web apps with Lua.  · [#lua](Index-by-Tag#lua) [#web-framework](Index-by-Tag#web-framework) [#dev-tools](Index-by-Tag#dev-tools)
+* **B** [Vega: A Visualization Grammar](https://vega.github.io/vega/) - Declarative visualization grammar for creating interactive data visualizations with JSON specifications.  · [#data-visualization](Index-by-Tag#data-visualization) [#design](Index-by-Tag#design) [#development](Index-by-Tag#development) · [M](For-Maciek)
+* **B** [Srcbook: TypeScript Notebook for Prototyping](https://github.com/srcbookdev/srcbook) - TypeScript notebook environment for rapid prototyping, interactive development, and exploratory code.  · [#development-tools](Index-by-Tag#development-tools) [#typescript](Index-by-Tag#typescript) [#productivity](Index-by-Tag#productivity) · [M](For-Maciek)
+* **B** [Buildware: Experimental AI Coding Tool](https://github.com/mckaywrigley/buildware-ai?tab=readme-ov-file) - Experimental AI-powered coding assistant tool for accelerated software development and productivity.  · [#ai-coding](Index-by-Tag#ai-coding) [#development-tools](Index-by-Tag#development-tools) [#ai](Index-by-Tag#ai)
+* **B** [Brainwaves on a Budget: Neural Networks from Toy EEG](https://geofflord.substack.com/p/brainwaves-on-a-budget) - Article on training neural networks using affordable brainwave sensors from consumer toy devices.  · [#ai-ml](Index-by-Tag#ai-ml) [#neurotechnology](Index-by-Tag#neurotechnology) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [Plasmo: Browser Extension Framework](https://github.com/PlasmoHQ/plasmo) - Comprehensive framework for building browser extensions with modern tooling and bundling support.  · [#browser-extensions](Index-by-Tag#browser-extensions) [#web-development](Index-by-Tag#web-development) [#framework](Index-by-Tag#framework) · [M](For-Maciek)
+* **B** [Robert Elder's Guide To GNU Coreutils](https://blog.robertelder.org/gnu-coreutils-package-guide/) - Comprehensive reference guide to GNU Coreutils covering essential Unix command-line system tools.  · [#linux](Index-by-Tag#linux) [#command-line](Index-by-Tag#command-line) [#system-tools](Index-by-Tag#system-tools) · [M](For-Maciek)
+* **B** [What I Learned Selling Bingo Card Creator](https://training.kalzumeus.com/newsletters/archive/selling_software_business) - Case study on selling a bootstrapped software business with lessons for entrepreneurs and buyers.  · [#entrepreneurship](Index-by-Tag#entrepreneurship) [#business](Index-by-Tag#business) [#saas](Index-by-Tag#saas)
+* **B** [Bug Squash: An Underrated Interview Question](https://blog.jez.io/bugsquash/) - Essay on bug squash as high-signal interview format for evaluating practical engineering skills.  · [#software-engineering](Index-by-Tag#software-engineering) [#interviewing](Index-by-Tag#interviewing) [#hiring](Index-by-Tag#hiring) · [M](For-Maciek)
+* **B** [Cucumber in Cypress: Step-by-Step Guide](https://filiphric.com/cucumber-in-cypress-a-step-by-step-guide) - Complete guide for integrating Cucumber BDD framework with Cypress end-to-end testing framework.  · [#testing](Index-by-Tag#testing) [#cypress](Index-by-Tag#cypress) [#bdd](Index-by-Tag#bdd) · [M](For-Maciek)
+* **B** [Teable: AI-Powered Airtable Alternative](https://github.com/teableio/teable) - Next-generation Airtable alternative with AI capabilities and Postgres backend for no-code apps.  · [#no-code](Index-by-Tag#no-code) [#databases](Index-by-Tag#databases) [#productivity](Index-by-Tag#productivity) · [M](For-Maciek)
+* **B** [Decision Hygiene Checklist for Leadership](https://leadershipeffect.com.au/decision-hygiene-checklist/#) - Checklist for improving leadership decisions by reducing cognitive bias and increasing clarity.  · [#leadership](Index-by-Tag#leadership) [#decision-making](Index-by-Tag#decision-making) [#business](Index-by-Tag#business)
+* **B** [Privoxy: Privacy-Focused Web Proxy](http://www.privoxy.org/) - Non-caching web proxy with advanced filtering for privacy, data modification, and HTTP headers.  · [#privacy](Index-by-Tag#privacy) [#network-tools](Index-by-Tag#network-tools) [#proxy](Index-by-Tag#proxy) · [M](For-Maciek)
+* **B** [Lessons Learned in 35 Years of Making Software](https://dev.jimgrey.net/2024/07/03/lessons-learned-in-35-years-of-making-software/) - Career retrospective on software management and industry lessons from Jim Grey's experience.  · [#software-engineering](Index-by-Tag#software-engineering) [#career](Index-by-Tag#career) [#management](Index-by-Tag#management) · [M](For-Maciek)
+* **B** [Self-Hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) - Open-source template for setting up secure, self-hosted AI workflows with essential tools.  · [#ai-development](Index-by-Tag#ai-development) [#self-hosted](Index-by-Tag#self-hosted) [#infrastructure](Index-by-Tag#infrastructure)
+* **B** [AI-Native Next.js Commerce Platform](https://github.com/yournextstore/yournextstore) - Open-source Stripe commerce framework built for AI development with Claude and Cursor.  · [#ecommerce](Index-by-Tag#ecommerce) [#nextjs](Index-by-Tag#nextjs) [#ai-dev](Index-by-Tag#ai-dev)
+* **B** [Webcrumbs: JavaScript Plugin Framework](https://github.com/webcrumbs-community/webcrumbs) - Framework for building reusable JavaScript plugins compatible with any site or stack.  · [#web-development](Index-by-Tag#web-development) [#plugins](Index-by-Tag#plugins) [#javascript](Index-by-Tag#javascript) · [M](For-Maciek)
+* **B** [Web-Check: All-in-One Website Analysis Tool](https://github.com/Lissy93/web-check) - Open-source OSINT tool for auditing websites and collecting security intelligence.  · [#osint](Index-by-Tag#osint) [#security](Index-by-Tag#security) [#web-analysis](Index-by-Tag#web-analysis)
+* **B** [Ultralytics YOLO: Computer Vision Library](https://github.com/ultralytics/ultralytics) - PyTorch library for object detection, segmentation, classification and tracking.  · [#computer-vision](Index-by-Tag#computer-vision) [#ml](Index-by-Tag#ml) [#yolo](Index-by-Tag#yolo)
+* **B** [Game AI Pro Free Book & Resources](https://www.gameaipro.com/) - Free online book chapters on game AI techniques and real-world implementations.  · [#game-ai](Index-by-Tag#game-ai) [#ai](Index-by-Tag#ai) [#learning](Index-by-Tag#learning)
+* **B** [Clean-Coder-AI: AI Developer & Project Manager](https://github.com/GregorD1A1/Clean-Coder-AI) - AI agents that plan projects in Todoist and execute code tasks automatically.  · [#ai-agents](Index-by-Tag#ai-agents) [#automation](Index-by-Tag#automation) [#project-management](Index-by-Tag#project-management)
+* **B** [oTranscribe Audio Interview Transcription](https://otranscribe.com/) - Free HTML5 app for transcribing recorded interviews with playback controls.  · [#transcription](Index-by-Tag#transcription) [#audio](Index-by-Tag#audio) [#productivity](Index-by-Tag#productivity)
+* **B** [Haystack: Automated QA Testing Tool](https://haystackeditor.com/) - Fast automated QA replaying customer interactions for regression testing.  · [#qa-testing](Index-by-Tag#qa-testing) [#automation](Index-by-Tag#automation) [#devops](Index-by-Tag#devops)
+* **B** [How to Be a Good Technical Lead?](https://news.ycombinator.com/item?id=10395046) - Hacker News discussion on technical leadership practices and mentorship.  · [#leadership](Index-by-Tag#leadership) [#management](Index-by-Tag#management) [#mentoring](Index-by-Tag#mentoring)
+* **B** [Stable Video Diffusion: Image-to-Video](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid) - Stability AI diffusion model generating videos from single image inputs.  · [#video-generation](Index-by-Tag#video-generation) [#diffusion](Index-by-Tag#diffusion) [#ai](Index-by-Tag#ai)
+* **B** [Primitive Recursive Functions for Working Programmers](https://matklad.github.io/2024/08/01/primitive-recursive-functions.html) - Practical explanation of when Turing-completeness matters in real code.  · [#theory](Index-by-Tag#theory) [#computability](Index-by-Tag#computability) [#algorithms](Index-by-Tag#algorithms)
+* **B** [Shipfast: Free AI-Focused SaaS Base](https://github.com/vietanhdev/shipfast) - Open-source SaaS template optimized for GenAI and LLM service startups.  · [#saas](Index-by-Tag#saas) [#ai-startup](Index-by-Tag#ai-startup) [#nextjs](Index-by-Tag#nextjs)
+* **B** [ShipFast: Next.js SaaS Startup Boilerplate](https://shipfa.st/) - Next.js starter template with essentials for launching SaaS products.  · [#nextjs](Index-by-Tag#nextjs) [#saas](Index-by-Tag#saas) [#boilerplate](Index-by-Tag#boilerplate)
+* **B** [TensorFlow Models on Coral Edge TPU](https://coral.ai/docs/edgetpu/models-intro/#compatibility-overview) - Guide for creating TensorFlow Lite models compatible with Edge TPU.  · [#edge-ai](Index-by-Tag#edge-ai) [#tensorflow](Index-by-Tag#tensorflow) [#embedded](Index-by-Tag#embedded)
+* **B** [Using DORA Metrics to Coach Engineering Teams](https://zarar.dev/using-dora-metrics-to-coach-teams/) - Guide for applying deployment metrics to technical team coaching.  · [#metrics](Index-by-Tag#metrics) [#team-coaching](Index-by-Tag#team-coaching) [#devops](Index-by-Tag#devops)
+* **B** [Whisper Medusa: Faster Speech Recognition](https://github.com/aiola-lab/whisper-medusa?tab=readme-ov-file) - Optimized Whisper model using Medusa heads for faster inference.  · [#speech-recognition](Index-by-Tag#speech-recognition) [#ml](Index-by-Tag#ml) [#optimization](Index-by-Tag#optimization)
+* **C** [Creating Standalone Lua Executables](https://stackoverflow.com/a/1150047/678074) - Stack Overflow discussion on compiling Lua into standalone executables; check for compilation approaches and trade-offs.  · [#lua](Index-by-Tag#lua) [#build-tools](Index-by-Tag#build-tools)
+* **C** [After 10 Years, Yelp Gave My App 4 Days](http://www.observationalhazard.com/2024/07/after-10-years-yelp-gave-my-app-4-days_29.html) - Post mortem of a developer's app shutdown after Yelp API deprecation; read for business lesson on API stability risks.  · [#api](Index-by-Tag#api) [#business-lesson](Index-by-Tag#business-lesson)
+* **C** [Compiling Common Lisp to an Executable](https://stackoverflow.com/questions/14171849/compiling-common-lisp-to-an-executable) - Stack Overflow question on compiling Common Lisp to Windows binaries; check for SBCL and other Lisp compiler options.  · [#lisp](Index-by-Tag#lisp) [#build-tools](Index-by-Tag#build-tools)
+* **C** [Lua Libraries and Tools](https://web.tecgraf.puc-rio.br/~lhf/ftp/lua/#srlua) - Luiz Henrique's collection of Lua development libraries and tools; browse for utility code to extend Lua projects.  · [#lua](Index-by-Tag#lua) [#dev-tools](Index-by-Tag#dev-tools) [#libraries](Index-by-Tag#libraries)
+* **C** [Neat CSS](https://neat.joeldare.com/) - Neat is a minimalist 3KB CSS framework for rapid lightweight site builds; use for constraint-driven web design.  · [#css](Index-by-Tag#css) [#web-dev](Index-by-Tag#web-dev) [#framework](Index-by-Tag#framework)
+* **C** [13ft: Open-Source Paywall Bypass](https://github.com/wasi-master/13ft?tab=readme-ov-file) - Custom open-source alternative replacement for 12ft.io enabling secure access to paywalled content.  · [#productivity](Index-by-Tag#productivity) [#paywall-bypass](Index-by-Tag#paywall-bypass) [#open-source](Index-by-Tag#open-source)
+* **C** [TextBundle: Standard Format for Text File Exchange](http://textbundle.org/) - Community standard for TextBundle format enabling seamless exchange of markdown and text files.  · [#standards](Index-by-Tag#standards) [#file-format](Index-by-Tag#file-format) [#productivity](Index-by-Tag#productivity)
+* **C** [ReactJS Interview Questions 2024](https://github.com/Vasu7389/ReactJs-Interview-Question?tab=readme-ov-file#1-how-does-react-work) - Curated React interview questions covering beginner to advanced topics for 2024 interviews.  · [#react](Index-by-Tag#react) [#web-development](Index-by-Tag#web-development) [#interviewing](Index-by-Tag#interviewing) · [M](For-Maciek)
+* **C** [Lessons Learned in Project Management](https://activecollab.com/blog/project-management/lessons-learned) - Guide on capturing and applying lessons learned in project management with key steps.  · [#project-management](Index-by-Tag#project-management) [#business](Index-by-Tag#business) [#process](Index-by-Tag#process)
+* **C** [Beyond Clean Code: Layers of Optimization](https://tobeva.com/articles/beyond/) - Essay on software optimization strategies beyond traditional code cleanliness.  · [#optimization](Index-by-Tag#optimization) [#code-quality](Index-by-Tag#code-quality) [#performance](Index-by-Tag#performance)
+* **C** [Real-time Face Swap & Video Deepfake](https://github.com/hacksider/Deep-Live-Cam) - Fast deepfake generation using single image input for video face replacement.  · [#computer-vision](Index-by-Tag#computer-vision) [#ai-video](Index-by-Tag#ai-video) [#deepfake](Index-by-Tag#deepfake)
+* **C** [Lisp's Grandfather Paradox](https://danielsz.github.io/20240718T060528--lisps-grandfather-paradox__clojure_lisp_scheme.html) - Essay connecting Lisp's origins to mathematical recursion and finitism.  · [#lisp](Index-by-Tag#lisp) [#recursion](Index-by-Tag#recursion) [#theory](Index-by-Tag#theory)
+* **C** [PeerFetch: Peer-to-Peer HTTP Over WebRTC](https://github.com/ambianic/peerfetch) - Library enabling HTTP requests through peer-to-peer WebRTC connections.  · [#p2p](Index-by-Tag#p2p) [#webrtc](Index-by-Tag#webrtc) [#networking](Index-by-Tag#networking)
+* **C** [Introduction to Reverse Engineering](https://0xinfection.github.io/reversing/) - Beginner's guide to reverse engineering techniques and methodology.  · [#reverse-engineering](Index-by-Tag#reverse-engineering) [#security](Index-by-Tag#security) [#learning](Index-by-Tag#learning)
+* **D** [Avalanche Academy: Blockchain L1 Platform](https://academy.avax.network/) - Educational documentation for Avalanche blockchain network and development.  · [#blockchain](Index-by-Tag#blockchain) [#web3](Index-by-Tag#web3) [#learning](Index-by-Tag#learning)
+* **D** [ISO20022 Open Source Banking Payment Library](https://www.iso20022js.com/) - Enterprise library for creating ISO20022 financial messages.  · [#fintech](Index-by-Tag#fintech) [#banking](Index-by-Tag#banking) [#payments](Index-by-Tag#payments)
+* **D** [12ft.io: Paywall Bypass Tool](https://12ft.io/) - (unverified - page not reachable)  · [#privacy](Index-by-Tag#privacy) [#productivity](Index-by-Tag#productivity) [#content-access](Index-by-Tag#content-access) · [archived](https://web.archive.org/web/20250713174441/https://12ft.io/)
+* **D** [Creating Web API with Lua Using Nginx OpenResty](https://dev.to/forkbomb/creating-an-api-with-lua-using-openresty-42mc) - (unverified - page not reachable)  · [#lua](Index-by-Tag#lua) [#nginx](Index-by-Tag#nginx) [#api](Index-by-Tag#api) · [archived](https://web.archive.org/web/20251022110809/https://dev.to/forkbomb/creating-an-api-with-lua-using-openresty-42mc)
+* **D** [Every React Concept Explained in 12 Minutes](https://www.youtube.com/watch?v=wIyHSOugGGw) - (unverified - page not reachable)  · [#react](Index-by-Tag#react) [#web-development](Index-by-Tag#web-development) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **D** [Free Tools to Build a Successful Startup](https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41) - (unverified - page not reachable)  · [#startup](Index-by-Tag#startup) [#tools](Index-by-Tag#tools) · [archived](https://web.archive.org/web/20240709063705/https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41)
+* **D** [Indie Makers Community](https://www.skool.com/indiemakers/about) - (unverified - page not reachable)  · [#community](Index-by-Tag#community) [#indie-makers](Index-by-Tag#indie-makers) · [archived](https://web.archive.org/web/20240914034618/https://www.skool.com/indiemakers/about)
+* **D** [TensorRT-LLM Mamba Model Examples](https://github.com/NVIDIA/TensorRT-LLM/tree/main/examples/mamba) - (unverified - page not reachable)  · [#llm](Index-by-Tag#llm) [#ai-development](Index-by-Tag#ai-development) [#optimization](Index-by-Tag#optimization) · [archived](https://web.archive.org/web/20250415001446/https://github.com/NVIDIA/TensorRT-LLM/tree/main/examples/mamba)
+* **D** [Vanilla JSX: A Case For Native JSX](https://vanillajsx.com/) - (unverified - page not reachable)  · [#web-development](Index-by-Tag#web-development) [#javascript](Index-by-Tag#javascript) [#jsx](Index-by-Tag#jsx)
+* **D** [Why 100+ Developers Can't Ship Faster](https://www.greptile.com/blog/100-devs) - (unverified - page not reachable)  · [#development](Index-by-Tag#development) [#productivity](Index-by-Tag#productivity) [#shipping](Index-by-Tag#shipping) · [archived](https://web.archive.org/web/20250902004553/https://www.greptile.com/blog/100-devs)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [M8 Tracker Headless Setup Documentation](https://github.com/DirtyWave/M8Docs/blob/main/docs/M8HeadlessSetup.md) - Guide for running M8 chip tracker hardware in headless mode without screen.  · [#m8-tracker](Index-by-Tag#m8-tracker) [#sequencer](Index-by-Tag#sequencer) [#music-production](Index-by-Tag#music-production) · [M](For-Maciek)
+* **B** [Shazam Song Recognition Algorithm](https://github.com/cgzirim/not-shazam) - Song recognition algorithm inspired by Shazam's fingerprinting approach; study to understand audio matching and music identification tech.  · [#music-tech](Index-by-Tag#music-tech) [#audio](Index-by-Tag#audio) [#algorithm](Index-by-Tag#algorithm) · [M](For-Maciek)
+* **B** [Harley Benton StreetBox-60 Portable Amplifier](https://www.thomann.pl/harley_benton_streetbox_60.htm?reload=1&__cTr=5599d817-61a4-4029-90d2-ed5feef7667e) - Harley Benton StreetBox-60 is a portable battery-powered amplifier for acoustic instruments; review for gigging or practice.  · [#music-gear](Index-by-Tag#music-gear) [#amplifier](Index-by-Tag#amplifier) [#portable](Index-by-Tag#portable) · [M](For-Maciek)
+* **B** [m8c: M8 Tracker Headless Client](https://github.com/laamaa/m8c) - m8c is a cross-platform headless client for M8 tracker; download for live music composition on Linux, Mac, Windows.  · [#music-tech](Index-by-Tag#music-tech) [#tracker](Index-by-Tag#tracker) [#midi](Index-by-Tag#midi) · [M](For-Maciek)
+* **B** [Aphex Twin Production Breakdown](https://cdm.link/2017/07/aphex-twin-gave-us-peek-inside-90s-classic-heres-learned/) - Analysis of Aphex Twin's Vordhosbn production and 90s tracker music history.  · [#electronic-music](Index-by-Tag#electronic-music) [#production](Index-by-Tag#production) [#trackers](Index-by-Tag#trackers) · [M](For-Maciek)
+* **B** [Nunomo Qun Mk2 Portable Synthesizer](https://www.musicstore.com/pl_PL/PLN/Nunomo-Qun-Mk2/art-SYN0008390-000?campaign=GShopping/PL&ProgramUUID=8ZbAqJar8cAAAAFlQFpyjI.B&gad_source=1&gbraid=0AAAAAqbWfoW41jKrLcCplYKZX7ijejwcc&gclid=Cj0KCQjwtZK1BhDuARIsAAy2VztVPfDASorA0txsUJOHQF3fgx4rdYLR9ouWIo_7HJDt5UhAUzRLH5saAj4CEALw_wcB) - Compact portable synth with looper, sequencer, FM and granular synthesis.  · [#synth](Index-by-Tag#synth) [#music-gear](Index-by-Tag#music-gear) [#portable](Index-by-Tag#portable) · [M](For-Maciek)
+* **B** [Ghazala: DIY Audio & Circuit Bending Artist](http://www.anti-theory.com/bio/) - Bio page of pioneering self-taught circuit bender and multimedia artist.  · [#circuit-bending](Index-by-Tag#circuit-bending) [#diy-audio](Index-by-Tag#diy-audio) [#artist](Index-by-Tag#artist) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [CRT Effects on Pixel Art](https://www.datagubbe.se/crt/) - Analysis of how CRT displays render pixel art aesthetically; read for retro computing appreciation and visual design principles.  · [#pixel-art](Index-by-Tag#pixel-art) [#retro](Index-by-Tag#retro) [#crt](Index-by-Tag#crt) · [M](For-Maciek)
+* **B** [Serial Over USB on RPi Zero W](https://forums.raspberrypi.com/viewtopic.php?t=228236) - Raspberry Pi forum discussion on serial-over-USB configuration; check for hardware setup guidance and wiring reference.  · [#electronics](Index-by-Tag#electronics) [#raspberrypi](Index-by-Tag#raspberrypi) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Pilet: Portable Pi5 Mini-Computer with 7-Hour Battery](https://soulscircuit.com/pilet#followSection) - Open-source portable mini-computer with Raspberry Pi 5, dual 8000mAh battery in 5" and 7" variants.  · [#hardware](Index-by-Tag#hardware) [#single-board-computer](Index-by-Tag#single-board-computer) [#portable](Index-by-Tag#portable) · [M](For-Maciek)
+* **B** [Ditch the Sim Rig: Convert Your Car to a Simulator](https://outlandnish.com/hacks/ditch-the-sim-rig-use-your-car-instead/) - DIY guide to using a real car as simulation rig via CAN bus tools instead of dedicated hardware.  · [#diy-projects](Index-by-Tag#diy-projects) [#car-hacking](Index-by-Tag#car-hacking) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [HID-Remapper: Programmable USB Adapter](https://github.com/jfedor2/hid-remapper) - Open-source programmable USB adapter for remapping input devices and custom controller setup.  · [#hardware](Index-by-Tag#hardware) [#electronics](Index-by-Tag#electronics) [#usb](Index-by-Tag#usb) · [M](For-Maciek)
+* **B** [KnitScape: Computational Design for Knitting Patterns](https://depts.washington.edu/machines/projects/knitscape/) - System for computational design and simulation of slip and tuck colorwork knitting patterns.  · [#computational-design](Index-by-Tag#computational-design) [#crafts](Index-by-Tag#crafts) [#creative-tech](Index-by-Tag#creative-tech) · [M](For-Maciek)
+* **B** [Video Feedback Fractals with Remote Fishes](https://www.youtube.com/watch?v=KqHgCx4Lk_w) - Video art demonstration of fractal patterns from analog video feedback loops.  · [#video-feedback](Index-by-Tag#video-feedback) [#generative](Index-by-Tag#generative) [#art](Index-by-Tag#art) · [M](For-Maciek)
+* **B** [HackberryPi Cyberdeck: Portable Computing](https://www.tindie.com/products/zitaotech/hackberrypi-cyberdeck-handheld-with-bbq10-keyboard/) - Handheld Raspberry Pi device with mechanical keyboard for portable hacking.  · [#cyberdeck](Index-by-Tag#cyberdeck) [#raspberry-pi](Index-by-Tag#raspberry-pi) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [CABLES Visual Programming Editor (Offline)](https://cables.gl/standalone) - Open-source node-based visual editor for creative coding, runs locally.  · [#creative-coding](Index-by-Tag#creative-coding) [#visual-programming](Index-by-Tag#visual-programming) [#generative](Index-by-Tag#generative) · [M](For-Maciek)
+* **C** [Low Cost Robot](https://github.com/AlexanderKoch-Koch/low_cost_robot?tab=readme-ov-file) - Open-source low-cost robotics project repository with hardware designs, code, and instructions.  · [#robotics](Index-by-Tag#robotics) [#hardware](Index-by-Tag#hardware) [#maker](Index-by-Tag#maker) · [M](For-Maciek)
+* **C** [Fixing Kindle Fire Boot Loop Recovery](https://android.stackexchange.com/questions/209507/fixing-a-kindle-fire-x43z60) - (Verify via Stack Exchange) Solutions for recovering Kindle Fire from boot loop.  · [#kindle](Index-by-Tag#kindle) [#android](Index-by-Tag#android) [#repair](Index-by-Tag#repair) · [M](For-Maciek) · [archived](https://web.archive.org/web/20201022122936/https://android.stackexchange.com/questions/209507/fixing-a-kindle-fire-x43z60)
+* **C** [Kindle Fire HD System Recovery Tool](https://xdaforums.com/t/kfhd-system-img-restore-tool-updated-links-5-15-14.1951254/) - XDA forum tool for restoring system image after failed device modifications.  · [#kindle](Index-by-Tag#kindle) [#recovery](Index-by-Tag#recovery) [#android](Index-by-Tag#android) · [M](For-Maciek)
+* **C** [Using Kindle as E-ink Display Monitor](https://gist.github.com/adtac/eb639d3c707b55a28f0ee9a420aa7e0c) - Technical guide for converting Kindle into external e-ink coding display.  · [#kindle](Index-by-Tag#kindle) [#eink](Index-by-Tag#eink) [#hardware-hack](Index-by-Tag#hardware-hack) · [M](For-Maciek)
+* **C** [Ask HN: Learning Robotics With Children](https://news.ycombinator.com/item?id=41070703) - Hacker News discussion on best approaches for teaching robotics to kids.  · [#robotics](Index-by-Tag#robotics) [#education](Index-by-Tag#education) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **C** [Installing Android 7 on Kindle Fire HD](https://www.youtube.com/watch?v=21b5Fl-FEaE) - Video tutorial for installing full Android OS on Kindle Fire HD.  · [#kindle](Index-by-Tag#kindle) [#android](Index-by-Tag#android) [#hardware-mod](Index-by-Tag#hardware-mod) · [M](For-Maciek)
+* **C** [Installing Stock Android on Kindle Fire 2012](https://www.quora.com/How-can-I-install-and-run-the-Android-operating-system-on-my-Kindle-Fire-2012-release-not-an-HD) - Guide for running full Android OS on 2012 Kindle Fire tablet.  · [#android](Index-by-Tag#android) [#kindle](Index-by-Tag#kindle) [#hardware-mod](Index-by-Tag#hardware-mod) · [M](For-Maciek)
+* **C** [Rooting Boox Palma E-reader Discussion](https://www.mobileread.com/forums/showthread.php?p=4404189) - Forum discussion about jailbreaking Boox Palma e-ink tablet.  · [#eink](Index-by-Tag#eink) [#android-mod](Index-by-Tag#android-mod) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **D** [100R — about us](https://100r.co/site/about_us.html) - (unverified - page not reachable)  · [#art](Index-by-Tag#art) [#creative-computing](Index-by-Tag#creative-computing) · [M](For-Maciek) · [archived](https://web.archive.org/web/20250219222445/https://100r.co/site/about_us.html)
 
+<a name="life"></a>
+## Life - health, learning, admin
 
+* **B** [18 Cognitive Bias Examples: Mental Mistakes in Business](https://www.visualcapitalist.com/18-cognitive-bias-examples-mental-mistakes/) - Guide to 18 common cognitive biases affecting business and investment decisions with examples.  · [#psychology](Index-by-Tag#psychology) [#decision-making](Index-by-Tag#decision-making) [#business](Index-by-Tag#business)
+* **B** [Marshmallow Test Does Not Predict Adult Outcomes](https://srcd.onlinelibrary.wiley.com/doi/10.1111/cdev.14129) - (Verify via Wiley) Study refuting marshmallow test's predictive validity.  · [#psychology](Index-by-Tag#psychology) [#research](Index-by-Tag#research) [#behavioral-science](Index-by-Tag#behavioral-science) · [archived](https://web.archive.org/web/20250722042321/https://srcd.onlinelibrary.wiley.com/doi/10.1111/cdev.14129)
+* **B** [ADHD w Dorosłych (Polish)](https://www.centrumnowa.pl/jak-wyglada-adhd-u-osob-doroslych/) - Polish mental health guide on adult ADHD symptoms and prevalence.  · [#adhd](Index-by-Tag#adhd) [#mental-health](Index-by-Tag#mental-health) [#polish](Index-by-Tag#polish)
+* **B** [Loss of Community and Youth Mental Health](https://www.afterbabel.com/p/the-upstream-cause-of-the-youth-mental) - Essay analyzing upstream causes of youth mental health crisis.  · [#mental-health](Index-by-Tag#mental-health) [#community](Index-by-Tag#community) [#society](Index-by-Tag#society)
+* **C** [Parasites Are Everywhere](https://www.smithsonianmag.com/science-nature/parasites-are-everywhere-so-why-do-so-few-researchers-study-them-180984753/) - Research article explaining why parasitology lacks attention despite parasites' ubiquity; read for research career trend insights.  · [#biology](Index-by-Tag#biology) [#research](Index-by-Tag#research)
+* **C** [Uniqueness Bias: Why It Matters](https://arxiv.org/abs/2408.07710) - Research paper on uniqueness bias in managers; correlates bias with forecasting accuracy; read for project management insights.  · [#behavioral-economics](Index-by-Tag#behavioral-economics) [#research](Index-by-Tag#research)
 
-* [ | Lessons learned in 35 years of making software | By Jim Grey | Lessons learned in 35 years of making software – Jim Grey](https://dev.jimgrey.net/2024/07/03/lessons-learned-in-35-years-of-making-software/)
 
+<!-- curator-nav -->
 
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
-* [ | 7 Key Steps in Lessons Learned in Project Management | What Are the Lessons Learned in Project Management? | 7 Key Steps in Lessons Learned in Project Management · Blog · ActiveCollab](https://activecollab.com/blog/project-management/lessons-learned)
+**2024**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-
-
-* [ | I asked 100 devs they aren't shipping faster. Here's what I learned. | Codebase | I asked 100 devs they aren't shipping faster. Here's what I learned. | Greptile Blog](https://www.greptile.com/blog/100-devs)
-
-
-
-* [Build, re(use) and share your own JavaScript plugins that effortlessly match your website's style. 🌟 Star to support our work! | Global navigation | Navigation Menu | webcrumbs-community/webcrumbs: Build, re(use) and share your own JavaScript plugins that effortlessly match your website's style. 🌟 Star to support our work!](https://github.com/webcrumbs-community/webcrumbs)
-
-
-
-* [ | 7-hour battery life | powered by dual 8000mah batteries -- take your pi5 anywhere. | pilet](https://soulscircuit.com/pilet#followSection)
-
-
-
-* [ | Simon Willison’s Weblog | Claude’s API now supports CORS requests, enabling client-side applications | Claude’s API now supports CORS requests, enabling client-side applications](https://simonwillison.net/2024/Aug/23/anthropic-dangerous-direct-browser-access/)
-
-
-
-* [ | Welcome to TextBundle.org! | Supporting Apps | Welcome to TextBundle.org!](http://textbundle.org/)
-
-
-
-* [ | Vega – A Visualization Grammar |  | A Visualization Grammar | Vega](https://vega.github.io/vega/)
-
-
-
-* [ build and run a Mamba model in TensorRT-LLM on a single GPU](https://github.com/NVIDIA/TensorRT-LLM/tree/main/examples/mamba)
-
-* [ | How to Build Anything Extremely Quickly | 12 thoughts on “How to Build Anything Extremely Quickly” | How to Build Anything Extremely Quickly - Learn How To Learn](https://learnhowtolearn.org/how-to-build-extremely-quickly/)
-
-* [The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows. | Global navigation | Navigation Menu | n8n-io/self-hosted-ai-starter-kit: The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows.](https://github.com/n8n-io/self-hosted-ai-starter-kit)
-
-
-
-* [ | Its a live | Primary navigation | Stavros Korokithakis / Its a live · GitLab](https://gitlab.com/stavros/itsalive)
-
-
-
-* [ | 18 Cognitive Bias Examples Show Why Mental Mistakes Get Made | Visual Capitalist | 18 Cognitive Bias Examples Show Why Mental Mistakes Get Made](https://www.visualcapitalist.com/18-cognitive-bias-examples-mental-mistakes/)
-
-
-
-* [No description, website, or topics provided. | Global navigation | Navigation Menu | AlexanderKoch-Koch/low_cost_robot](https://github.com/AlexanderKoch-Koch/low_cost_robot?tab=readme-ov-file)
-
-
-
-* [ | What I Learned Selling A Software Business | A Brief Background on BCC | What I Learned Selling Bingo Card Creator](https://training.kalzumeus.com/newsletters/archive/selling_software_business)
-
-
-
-* [ | Economics > General Economics | The Accessibility Forum is back! | [2408.07710] Uniqueness Bias: Why It Matters, How to Curb It](https://arxiv.org/abs/2408.07710)
-
-
-
-* [Easiest setup for replacing AdBlock which is a memory hog with MUCH lighter setup based on privoxy. | Global navigation | Navigation Menu | maciejjankowski/adblock-meets-privoxy-miniweb: Easiest setup for replacing AdBlock which is a memory hog with MUCH lighter setup based on privoxy.](https://github.com/maciejjankowski/adblock-meets-privoxy-miniweb)
-
-
-
-* [ | Privoxy - Home Page |  | Privoxy - Home Page](http://www.privoxy.org/)
-
-
-
-* [ | Decision Hygiene Checklist: Mastering Unbiased Leadership Decisions | Introduction | Decision Hygiene Checklist | The Leadership Effect](https://leadershipeffect.com.au/decision-hygiene-checklist/#)
-[[mgmt]]
-
-
-* [ | An underrated software engineering interview question |  | An underrated software engineering interview question – Jake Zimmerman](https://blog.jez.io/bugsquash/)
-
-
-
-* [Get ready to ace your ReactJS job interview with our top questions for 2024. From beginners to experienced developers, we've got you covered. 🚀 Worth to Star? ⭐ Checkout out the YouTube channel for similar content -> https://www.youtube.com/@codinn-dot-dev | Global navigation | Navigation Menu | Vasu7389/ReactJs-Interview-Question: Get ready to ace your ReactJS job interview with our top questions for 2024. From beginners to experienced developers, we've got you covered. 🚀 Worth to Star? ⭐ Checkout out the YouTube channel for similar content -> https://www.youtube.com/@codinn-dot-dev](https://github.com/Vasu7389/ReactJs-Interview-Question?tab=readme-ov-file#1-how-does-react-work)
-
-
-
-* [ | Cucumber in Cypress: A step by step guide | My thoughts on using Cucumber | Cucumber in Cypress: A step by step guide Filip Hric](https://filiphric.com/cucumber-in-cypress-a-step-by-step-guide)
-
-
-
-* [ | Browse a cleaner web! | FAQ | 12ft](https://12ft.io/)
-
-
-
-* [My own custom 12ft.io replacement | Global navigation | Navigation Menu | wasi-master/13ft: My own custom 12ft.io replacement](https://github.com/wasi-master/13ft?tab=readme-ov-file)
-
-
-
-* [USB input remapping dongle | Global navigation | Navigation Menu | jfedor2/hid-remapper: USB input remapping dongle](https://github.com/jfedor2/hid-remapper)
-
-
-
-* [TypeScript notebook for rapid prototyping | Global navigation | Navigation Menu | srcbookdev/srcbook: TypeScript notebook for rapid prototyping](https://github.com/srcbookdev/srcbook)
-
-
-
-* [🧩 The Browser Extension Framework | Global navigation | Navigation Menu | PlasmoHQ/plasmo: 🧩 The Browser Extension Framework](https://github.com/PlasmoHQ/plasmo)
-
-
-
-* [ | A case for vanilla JSX |  | Vanilla JSX](https://vanillajsx.com/)
-
-
-
-* [ | Ditch the Sim Rig! Use Your Car Instead | Background | Ditch the Sim Rig! Use Your Car Instead](https://outlandnish.com/hacks/ditch-the-sim-rig-use-your-car-instead/)
-
-
-
-* [ | R&D Reflections | Create your profile | Brainwaves on a Budget - by Geoff Lord - R&D Reflections](https://geofflord.substack.com/p/brainwaves-on-a-budget)
-
-
-
-* [very React Concept Explained in 12 Minutes - YouTube](https://www.youtube.com/watch?v=wIyHSOugGGw)
-
-
-* [Guide To GNU Coreutils Robert Elder's ](https://blog.robertelder.org/gnu-coreutils-package-guide/)
-* [ |  |  | KnitScape](https://depts.washington.edu/machines/projects/knitscape/)
-
-
-
-* [buildware.ai | Global navigation | Navigation Menu | mckaywrigley/buildware-ai](https://github.com/mckaywrigley/buildware-ai?tab=readme-ov-file)
-
-
-
-
-
-* [ | NEON Console](https://console.neon.tech/app/projects)
-* [✨ The Next Gen Airtable Alternative: No-Code Postgres | Global navigation | Navigation Menu | teableio/teable: ✨ The Next Gen Airtable Alternative: No-Code Postgres](https://github.com/teableio/teable) [[Low Code]]
-
-* [Modern Commerce with Next.js and Stripe as the backend. | Global navigation | Navigation Menu | yournextstore/yournextstore: Modern Commerce with Next.js and Stripe as the backend.](https://github.com/yournextstore/yournextstore)
-
-
-
-* [real time face swap and one-click video deepfake with only a single image (uncensored) | Global navigation | Navigation Menu | hacksider/Deep-Live-Cam: real time face swap and one-click video deepfake with only a single image (uncensored)](https://github.com/hacksider/Deep-Live-Cam)
-
-
-
-* [ |  | We Care About Your Privacy | (4) How can I install and run the Android operating system on my Kindle Fire (2012 release; not an HD)? - Quora](https://www.quora.com/How-can-I-install-and-run-the-Android-operating-system-on-my-Kindle-Fire-2012-release-not-an-HD)
-[[kindle]] [[Gear]]
-
-
-* [ | CABLES](https://cables.gl/standalone)
-
-
-
-* [ communicate with banks using open ISO20022 standards | Open source
-Enterprise-grade ISO20022 Infrastructure | Request a feature you would like to see | iso20022.js](https://www.iso20022js.com/)
-
-
-
-* [ | oTranscribe |  | oTranscribe](https://otranscribe.com/)
-
-
-
-* [ | Operates the Koala Sampler app from the SP-404MK2 |  | Operates the Koala Sampler app from the SP-404MK2](https://static.roland.com/manuals/sp-404mk2_v4_koala_sampler/eng/164266033.html) ## [[Audio Gear]] [[Gear]]
-* [ | LISP'S GRANDFATHER PARADOX | FOOTNOTES: | Lisp's grandfather paradox](https://danielsz.github.io/20240718T060528--lisps-grandfather-paradox__clojure_lisp_scheme.html)
-* [ | Primitive Recursive Functions For A Working ProgrammerAug 1, 2024 | Part I: TL;DR | Primitive Recursive Functions For A Working Programmer](https://matklad.github.io/2024/08/01/primitive-recursive-functions.html)
-* [DIY audio, self-taught, self-executed, self-exiled multi-media artist](http://www.anti-theory.com/bio/)
-* [Using your Kindle as an e-ink monitor · GitHub](https://gist.github.com/adtac/eb639d3c707b55a28f0ee9a420aa7e0c)
-* FarmBot | Open-Source CNC Farming
-* [Anyone able to root Boox Palma? - MobileRead Forums](https://www.mobileread.com/forums/showthread.php?p=4404189)
-* [Jak wygląda ADHD u osób dorosłych? - Centrum Nowa | psychoterapia](https://www.centrumnowa.pl/jak-wyglada-adhd-u-osob-doroslych/)
-* [Beyond Clean Code | Tobeva Software](https://tobeva.com/articles/beyond/)
-* [Game AI Pro](https://www.gameaipro.com/)
-* [Aphex Twin gave us a peek inside a 90s classic. Here's what we learned. - CDM Create Digital Music](https://cdm.link/2017/07/aphex-twin-gave-us-peek-inside-90s-classic-heres-learned/)
-* [Using DORA metrics to coach teams | Zarar's blog](https://zarar.dev/using-dora-metrics-to-coach-teams/)
-* [Lissy93/web-check: 🕵️‍♂️ All-in-one OSINT tool for analysing any website](https://github.com/Lissy93/web-check)
-* [My favorite fractals I've made so far with Video Feedback Device & remote fishes (shorter version) - YouTube](https://www.youtube.com/watch?v=KqHgCx4Lk_w)
-* [M8Docs/docs/M8HeadlessSetup.md at main · Dirtywave/M8Docs](https://github.com/DirtyWave/M8Docs/blob/main/docs/M8HeadlessSetup.md)
-* [Nunomo Qun Mk2 | MUSIC STORE professional](https://www.musicstore.com/pl_PL/PLN/Nunomo-Qun-Mk2/art-SYN0008390-000?campaign=GShopping/PL&ProgramUUID=8ZbAqJar8cAAAAFlQFpyjI.B&gad_source=1&gbraid=0AAAAAqbWfoW41jKrLcCplYKZX7ijejwcc&gclid=Cj0KCQjwtZK1BhDuARIsAAy2VztVPfDASorA0txsUJOHQF3fgx4rdYLR9ouWIo_7HJDt5UhAUzRLH5saAj4CEALw_wcB)
-* [GregorD1A1/Clean-Coder-AI: Hire an AI junior developer](https://github.com/GregorD1A1/Clean-Coder-AI)
-* [Ask HN: Best way to learn robotics with a 10 year old? | Hacker News](https://news.ycombinator.com/item?id=41070703)
-* [Haystack](https://haystackeditor.com/)
-* [Introduction · Reverse Engineering](https://0xinfection.github.io/reversing/)
-* [Avalanche Academy](https://academy.avax.network/)
-* [ultralytics/ultralytics: NEW - YOLOv8 🚀 in PyTorch > ONNX > OpenVINO > CoreML > TFLite](https://github.com/ultralytics/ultralytics)
-* [Whisper - a mlx-community Collection](https://huggingface.co/collections/mlx-community/whisper-663256f9964fbb1177db93dc)
-* [stabilityai/stable-video-diffusion-img2vid · Hugging Face](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid)
-* [Indie Makers](https://www.skool.com/indiemakers/about)
-* [Free tools to build a successful startup - Indie Hackers](https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41)
-* [TensorFlow models on the Edge TPU | Coral](https://coral.ai/docs/edgetpu/models-intro/#compatibility-overview)
-* [Ask HN: How to Be a Good Technical Lead? | Hacker News](https://news.ycombinator.com/item?id=10395046)
-
-* [ | After Babel | What is Community? | The Upstream Cause of the Youth Mental Health Crisis is the Loss of Community](https://www.afterbabel.com/p/the-upstream-cause-of-the-youth-mental)
-
-
-* [TTS Whisper with Medusa heads | Global navigation | Navigation Menu | aiola-lab/whisper-medusa: Whisper with Medusa heads](https://github.com/aiola-lab/whisper-medusa?tab=readme-ov-file) [[AI]]
-
-
-
-* [ | Tindie | What you get: | HackberryPi Cyberdeck Handheld with BBQ10 Keyboard from ZitaoTech on Tindie](https://www.tindie.com/products/zitaotech/hackberrypi-cyberdeck-handheld-with-bbq10-keyboard/)
-
-
-
-* [ | Delay of gratification and adult outcomes: The Marshmallow Test does not reliably predict adult functioning | References | Delay of gratification and adult outcomes: The Marshmallow Test does not reliably predict adult functioning - Sperber - Child Development - Wiley Online Library](https://srcd.onlinelibrary.wiley.com/doi/10.1111/cdev.14129)
-
-
-
-* [Peer-to-peer HTTP over WebRTC. | Global navigation | Navigation Menu | ambianic/peerfetch: Peer-to-peer HTTP over WebRTC.](https://github.com/ambianic/peerfetch)
-
-
-
-* [ |  | 2 Answers | boot loop - Fixing a kindle fire X43Z60 - Android Enthusiasts Stack Exchange](https://android.stackexchange.com/questions/209507/fixing-a-kindle-fire-x43z60)
-
-
-
-* [ |  | 354 komentarze | (1) COMPLETE GUIDE To Installing Android 7 To Kindle | Tutorial | Kindle Fire HD 7 | RC Films - YouTube](https://www.youtube.com/watch?v=21b5Fl-FEaE)
-
-
-
-* [ | KFHD System.img Restore Tool- Updated links 5/15/14 |  | KFHD System.img Restore Tool- Updated links 5/15/14 | XDA Forums](https://xdaforums.com/t/kfhd-system-img-restore-tool-updated-links-5-15-14.1951254/)
-
-
-
-* [ | Ship your startup
-in days,not weeks | Supercharge your app instantly, launch faster, make $ | Launch Your Startup in Days, Not Weeks | ShipFast](https://shipfa.st/)
-
-
-
-* [The best free SaaS base for GenAI, LLM, and other AI Services. Ship your next Generative AI startups in days. | Global navigation | Navigation Menu | vietanhdev/shipfast: The best free SaaS base for GenAI, LLM, and other AI Services. Ship your next Generative AI startups in days.](https://github.com/vietanhdev/shipfast)
-
-
-
-* [ | Lessons learned in 35 years of making software | By Jim Grey | Lessons learned in 35 years of making software – Jim Grey](https://dev.jimgrey.net/2024/07/03/lessons-learned-in-35-years-of-making-software/)
-
-
-
-* [ | Come Grow With Us | DELVE Benefits Include: | Careers | Join the DELVE Team](https://delvedeeper.com/company/careers/)
-
-
-
-* [ | GSK Careers Job Search | 16 Results | GSK Careers Apply](https://jobs.gsk.com/en-gb/jobs?keywords=project%20manager&location=Warsaw&page=1)
-
-
-
-* [ | Creating a web API with Lua using Nginx OpenResty | DEV Community | Creating a web API with Lua using Nginx OpenResty - DEV Community](https://dev.to/forkbomb/creating-an-api-with-lua-using-openresty-42mc)
-
-
-
-* [ | about us | knowledge | 100R — about us](https://100r.co/site/about_us.html)
-
-
-
-* [ | Announcing Flux by Black Forest Labs: The Next Leap in Text-to-Image Models | Sign up for more like this. | Announcing Flux by Black Forest Labs: The Next Leap in Text-to-Image Models](https://blog.fal.ai/flux-the-largest-open-sourced-text2img-model-now-available-on-fal/)
-
-
-
-* [ | Oscar, an open-source contributor agent architecture | Goals | Oscar, an open-source contributor agent architecture](https://go.googlesource.com/oscar/+/refs/heads/master/README.md)
-
-
-
-* [ | How Google handles JavaScript throughout the indexing process | The evolution of Google’s rendering capabilities | How Google handles JavaScript throughout the indexing process – Vercel](https://vercel.com/blog/how-google-handles-javascript-throughout-the-indexing-process)
-
-
-
-* [ | { datagubbe } | The Effect of CRTs on Pixel Art | The Effect of CRTs on Pixel Art | datagubbe.se](https://www.datagubbe.se/crt/)
-
-
-
-* [An implementation of Shazam's song matching algorithm. | Global navigation | Navigation Menu | cgzirim/not-shazam: An implementation of Shazam's song matching algorithm.](https://github.com/cgzirim/not-shazam)
-
-
-
-* [ | Parasites Are Everywhere. Why Do So Few Researchers Study Them? | Looks like your ad blocker is on. | Parasites Are Everywhere. Why Do So Few Researchers Study Them? | Smithsonian](https://www.smithsonianmag.com/science-nature/parasites-are-everywhere-so-why-do-so-few-researchers-study-them-180984753/)
-
-
-
-* [ | Lapis | MODELS | Models - Lapis Reference Manual](https://leafo.net/lapis/reference/models.html#class-methods/Model:singular_name)
-
-
-
-* [ | Observational Hazard | David Kopec's Blog | After 10 Years, Yelp Gave My App 4 Days ~ Observational Hazard](http://www.observationalhazard.com/2024/07/after-10-years-yelp-gave-my-app-4-days_29.html)
-
-
-
-* [ | Neat CSS | About | Neat CSS](https://neat.joeldare.com/)
-
-
-
-* [Cross-platform M8 tracker headless client | Global navigation | Navigation Menu | laamaa/m8c: Cross-platform M8 tracker headless client](https://github.com/laamaa/m8c)
-
-* [ |  | Serial over usb on RPI Zero W | Serial over usb on RPI Zero W - Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=228236)
-* [ |  | Online motion design and video editor | PIKIMOV ☆ Free web-based motion design and video editor](https://pikimov.com/)
-* [ | libraries and tools for lua | Not actively developed | Luiz Henrique de Figueiredo: Libraries and tools for Lua](https://web.tecgraf.puc-rio.br/~lhf/ftp/lua/#srlua)
-* [Build a standalone executable from a Lua program. | Global navigation | Navigation Menu | ers35/luastatic: Build a standalone executable from a Lua program.](https://github.com/ers35/luastatic)
-* [Creating standalone Lua executables - Stack Overflow](https://stackoverflow.com/a/1150047/678074)
-* [ Compiling Common Lisp to an executable - Stack Overflow](https://stackoverflow.com/questions/14171849/compiling-common-lisp-to-an-executable)
-* [Sample Lua and C code to help you learn how to write Lua-based APIs. | Global navigation | Navigation Menu | tylerneylon/APIsWithLua: Sample Lua and C code to help you learn how to write Lua-based APIs.](https://github.com/tylerneylon/APIsWithLua)
-* [ | Programming in Lua (first edition) | Contents | Programming in Lua (first edition)](https://www.lua.org/pil/contents.html)
-
-
-* [ | Harley Benton StreetBox-60 | Portable Amplifier | Harley Benton StreetBox-60 – Thomann Poland](https://www.thomann.pl/harley_benton_streetbox_60.htm?reload=1&__cTr=5599d817-61a4-4029-90d2-ed5feef7667e)
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

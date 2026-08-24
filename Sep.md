@@ -1,71 +1,39 @@
-worth checking:
+# Sep 2024
+
+12 links - Work 8 · Music 2 · Life 2
+
+**On this page:** [Work](#work) · [Music](#music) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Aider: AI Pair Programming in Terminal](https://aider.chat/) - Terminal-based AI pair programming tool using LLMs to start and build on codebases.  · [#ai-pair-programming](Index-by-Tag#ai-pair-programming) [#llm-dev-tools](Index-by-Tag#llm-dev-tools)
+* **B** [What I Gave Up to Become an Engineering Manager](https://emdiary.substack.com/p/what-i-gave-up-to-become-an-em) - Engineering manager's essay on five key sacrifices required to transition successfully from individual contributor.  · [#career-development](Index-by-Tag#career-development) [#engineering-management](Index-by-Tag#engineering-management)
+* **B** [How to Succeed in MrBeast Production (Leaked PDF)](https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/) - Leaked onboarding document revealing MrBeast production company's workflow, team structure, and strategy.  · [#content-production](Index-by-Tag#content-production) [#video-creation](Index-by-Tag#video-creation)
+* **B** [Lesser Known Parts of Python Standard Library](https://www.trickster.dev/post/lesser-known-parts-of-python-standard-library/) - Deep dive into underutilized Python standard library modules and functions for advanced programming.  · [#python](Index-by-Tag#python) [#coding-techniques](Index-by-Tag#coding-techniques)
+* **B** [How to Tame Evil Dependencies](https://www.thoughtworks.com/insights/articles/how-to-tame-evil-dependencies) - Strategies for identifying, managing, and replacing problematic dependencies in large codebases.  · [#dependency-management](Index-by-Tag#dependency-management) [#software-quality](Index-by-Tag#software-quality)
+* **B** [Ask HN: How Do You Organize Work as Solo Developer?](https://news.ycombinator.com/item?id=41473997) - Hacker News thread with practical strategies for managing large projects as a solo developer.  · [#solo-development](Index-by-Tag#solo-development) [#productivity](Index-by-Tag#productivity)
+* **C** [Yi-Coder: Small but Mighty Code LLM](https://news.ycombinator.com/item?id=41453237) - Compact language model optimized for code generation and programming tasks without massive overhead.  · [#llm-models](Index-by-Tag#llm-models) [#code-generation](Index-by-Tag#code-generation)
+* **C** [Broadcast-Box: Portable Broadcasting System](https://github.com/Glimesh/broadcast-box) - Self-contained broadcasting system for streaming events and content production in compact form.  · [#streaming](Index-by-Tag#streaming) [#video-production](Index-by-Tag#video-production)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **B** [Chromatone: Visual Music Language Hub](https://chromatone.center/) - Interactive hub for learning, exploring, and teaching music theory using visual representations.  · [#music-theory](Index-by-Tag#music-theory) [#visualization](Index-by-Tag#visualization) · [M](For-Maciek)
+* **B** [Citizen DJ: Make Music from Library Collections](https://citizen-dj.labs.loc.gov/) - Public tool for creating hip-hop music by remixing free audio and video from library archives.  · [#music-creation](Index-by-Tag#music-creation) [#sampling](Index-by-Tag#sampling) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **C** [Huberman: Your Behavior Won't Be The Same](https://www.youtube.com/watch?v=xZVw-9ThmSM&list=WL&index=14&t=20s) - Dr. Huberman discusses neuroscience of behavior change and neuroplasticity for lasting transformation.  · [#neuroscience](Index-by-Tag#neuroscience) [#behavior-change](Index-by-Tag#behavior-change)
+* **C** [Shadow Work: 30-Day Transformation Challenge](https://www.youtube.com/watch?v=Ti006L8Qcek) - 30-day shadow work psychological practice for personal integration and behavioral transformation.  · [#personal-development](Index-by-Tag#personal-development) [#psychology](Index-by-Tag#psychology)
 
 
+<!-- curator-nav -->
 
-* [ | How to Build Anything Extremely Quickly | 12 thoughts on “How to Build Anything Extremely Quickly” | How to Build Anything Extremely Quickly - Learn How To Learn](https://learnhowtolearn.org/how-to-build-extremely-quickly/)
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
+**2024**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-
-* [ | Simon Willison’s Weblog | Recent articles | How to succeed in MrBeast production (leaked PDF)](https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/)
-
-
-
-* [ | How to tame evil dependencies |  | How to tame evil dependencies | Thoughtworks](https://www.thoughtworks.com/insights/articles/how-to-tame-evil-dependencies)
-
-
-
-
-* [ | I asked 100 devs they aren't shipping faster. Here's what I learned. | Codebase | I asked 100 devs they aren't shipping faster. Here's what I learned. | Greptile Blog](https://www.greptile.com/blog/100-devs)
-
-* [ |  | Rozdziały
-      
-    
-  
-  
-  
-  
-  
-  
-  Wyświetl wszystkie | (9) Shadow work: “do this for 30d, you will become unrecognizable” - YouTube](https://www.youtube.com/watch?v=Ti006L8Qcek)
-
-
-
-* [ |  | 6755 komentarzy | (9) "Your Behaviour Won't Be The Same" | Dr. Andrew Huberman (Stanford Neuroscientist) - YouTube](https://www.youtube.com/watch?v=xZVw-9ThmSM&list=WL&index=14&t=20s)
-
-
-
-* [ | Diary of an Engineering Manager | Create your profile | What I Gave Up To Become An Engineering Manager](https://emdiary.substack.com/p/what-i-gave-up-to-become-an-em)
-
-
-
-* [ | Trickster Dev |  | Lesser known parts of Python standard library – Trickster Dev](https://www.trickster.dev/post/lesser-known-parts-of-python-standard-library/)
-
-
-
-* [ |  |  | Ask HN: How do you organize work as a solo developer? | Hacker News](https://news.ycombinator.com/item?id=41473997)
-
-
-
-* [ | Aider is AI pair programming in your terminal | Getting started | Home | aider](https://aider.chat/)
-
-
-
-* [ |  |  | Yi-Coder: A Small but Mighty LLM for Code | Hacker News](https://news.ycombinator.com/item?id=41453237)
-
-
-
-* [ | Citizen DJ | Select a collection to start | Citizen DJ / Homepage](https://citizen-dj.labs.loc.gov/)
-
-
-
-* [ | Aider is AI pair programming in your terminal | Getting started | Home | aider](https://aider.chat/)
-
-
-
-* [ |  |  | Chromatone | Chromatone.center](https://chromatone.center/)
-
-
-
-* [A broadcast, in a box. | Global navigation | Navigation Menu | Glimesh/broadcast-box: A broadcast, in a box.](https://github.com/Glimesh/broadcast-box)
-
-
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

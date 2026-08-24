@@ -1,254 +1,103 @@
-worth checking:
+# Jul 2024
+
+72 links - Work 57 · Music 4 · Fun 6 · Life 5
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Promises From The Ground Up](https://www.joshwcomeau.com/javascript/promises/) - In-depth JavaScript tutorial building intuition for Promises through practical context and clear explanations.  · [#javascript](Index-by-Tag#javascript) [#promises](Index-by-Tag#promises) [#tutorial](Index-by-Tag#tutorial)
+* **A** [GraphRAG: New Tool for Complex Data Discovery](https://www.microsoft.com/en-us/research/blog/graphrag-new-tool-for-complex-data-discovery-now-on-github/) - Graph-based retrieval-augmented generation tool for improved question-answering over private datasets.  · [#rag](Index-by-Tag#rag) [#knowledge-graphs](Index-by-Tag#knowledge-graphs) [#llm](Index-by-Tag#llm)
+* **B** [Microjs: Micro-Frameworks Catalog](http://microjs.com/#) - Microjs is a catalog of lightweight JavaScript micro-frameworks and libraries; browse to find minimal dependencies for projects.  · [#web-dev](Index-by-Tag#web-dev) [#javascript](Index-by-Tag#javascript) [#framework](Index-by-Tag#framework)
+* **B** [Beyond Hypermodern: Python Is Easy Now](https://rdrn.me/postmodern-python/) - Article arguing Python development is pragmatic without needing hypermodern tooling; read for practical Python practices.  · [#python](Index-by-Tag#python) [#dev-practices](Index-by-Tag#dev-practices)
+* **B** [Chaos Engineering for Frontend Applications](https://omid.dev/2024/07/01/chaos-engineering-in-frontend-development/) - Guide to chaos engineering patterns for frontend resilience: network failures, auth expiry, offline sync, SSR hydration.  · [#testing](Index-by-Tag#testing) [#resilience](Index-by-Tag#resilience) [#frontend](Index-by-Tag#frontend)
+* **B** [Hakim El Hattab Portfolio](https://hakim.se/) - Portfolio showcasing front-end developer's projects including games, interfaces, and influential open-source libraries.  · [#portfolio](Index-by-Tag#portfolio) [#web-design](Index-by-Tag#web-design) [#inspiration](Index-by-Tag#inspiration)
+* **B** [Meta Segment Anything Model 2 (SAM2)](https://github.com/facebookresearch/segment-anything-2) - Meta's SAM 2 is a foundation model for image segmentation; download to segment objects and build computer vision apps.  · [#computer-vision](Index-by-Tag#computer-vision) [#ai](Index-by-Tag#ai) [#segmentation](Index-by-Tag#segmentation)
+* **B** [SQLite: Defense Against The Dark Arts](https://www.sqlite.org/security.html) - SQLite security documentation covering input validation, SQL injection prevention, and database protection strategies.  · [#database](Index-by-Tag#database) [#security](Index-by-Tag#security) [#reference](Index-by-Tag#reference)
+* **B** [Transfer Learning and Fine-tuning](https://www.tensorflow.org/tutorials/images/transfer_learning) - TensorFlow tutorial on transfer learning techniques for adapting pre-trained models to new image classification tasks.  · [#tensorflow](Index-by-Tag#tensorflow) [#ml](Index-by-Tag#ml) [#transfer-learning](Index-by-Tag#transfer-learning)
+* **B** [What PWA Can Do Today](https://whatpwacando.today/) - What PWA Can Do Today showcases modern Progressive Web App capabilities; browse for PWA feature inspiration and demos.  · [#pwa](Index-by-Tag#pwa) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Pipes Documentation](https://www.pipes.digital/docs) - Visual programming editor for feed processing, automation, and data workflows—spiritual successor to Yahoo Pipes.  · [#feed-automation](Index-by-Tag#feed-automation) [#visual-programming](Index-by-Tag#visual-programming) [#workflow](Index-by-Tag#workflow)
+* **B** [Mistral NeMo](https://mistral.ai/news/mistral-nemo/) - Mistral's lightweight AI model optimized for enterprise deployment, customization, and cost-effective inference.  · [#llm-models](Index-by-Tag#llm-models) [#mistral](Index-by-Tag#mistral) [#ai](Index-by-Tag#ai)
+* **B** [reveal.js API Documentation](https://revealjs.com/api/) - Complete JavaScript API reference for controlling reveal.js slide presentations and checking presentation state.  · [#presentations](Index-by-Tag#presentations) [#javascript](Index-by-Tag#javascript) [#reveal-js](Index-by-Tag#reveal-js)
+* **B** [BoilerplateHub - SaaS Boilerplates](https://boilerplatehub.com/) - Curated directory of pre-built SaaS starter kits with integrated authentication, payments, and infrastructure.  · [#saas](Index-by-Tag#saas) [#boilerplates](Index-by-Tag#boilerplates) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Mitigating Skeleton Key, a new type of generative AI jailbreak technique](https://www.microsoft.com/en-us/security/blog/2024/06/26/mitigating-skeleton-key-a-new-type-of-generative-ai-jailbreak-technique/) - Microsoft Security Blog documenting a novel LLM jailbreak bypassing built-in safety and platform controls.  · [#ai-security](Index-by-Tag#ai-security) [#jailbreak](Index-by-Tag#jailbreak) [#safety](Index-by-Tag#safety)
+* **B** [(Ask HN) Lesser-known Cool Web-Oriented Tech](https://news.ycombinator.com/item?id=41049353) - Hacker News discussion exploring underrated modern web technologies and emerging development frameworks.  · [#web-dev](Index-by-Tag#web-dev) [#discussion](Index-by-Tag#discussion) [#tech-discovery](Index-by-Tag#tech-discovery)
+* **B** [Bulma CSS Framework](https://bulma.io/documentation/) - Documentation for lightweight Flexbox-based CSS framework ideal for rapid, responsive web development.  · [#css-framework](Index-by-Tag#css-framework) [#web-dev](Index-by-Tag#web-dev) [#flexbox](Index-by-Tag#flexbox)
+* **B** [Hall of Shame: Dark Patterns & Unethical Design](https://hallofshame.design/collection/) - Comprehensive catalog of deceptive design patterns sorted by category to improve ethical UX awareness.  · [#ux-design](Index-by-Tag#ux-design) [#dark-patterns](Index-by-Tag#dark-patterns) [#ethics](Index-by-Tag#ethics)
+* **B** [Tailwind UI - Components & Templates](https://tailwindui.com/) - Official component library and ready-made UI templates by Tailwind CSS creators for rapid development.  · [#tailwind-css](Index-by-Tag#tailwind-css) [#ui-components](Index-by-Tag#ui-components) [#web-dev](Index-by-Tag#web-dev)
+* **B** [(Ask HN) Acquiring First SaaS Customers](https://news.ycombinator.com/item?id=40996370) - Hacker News discussion on customer acquisition strategies and early growth tactics for SaaS startups.  · [#saas](Index-by-Tag#saas) [#business](Index-by-Tag#business) [#customer-acquisition](Index-by-Tag#customer-acquisition)
+* **B** [Micro Agent - AI Coding Assistant](https://www.builder.io/blog/micro-agent) - BuilderIO's open-source AI agent that generates reliable production-ready code using test guardrails.  · [#ai-agents](Index-by-Tag#ai-agents) [#code-generation](Index-by-Tag#code-generation) [#testing](Index-by-Tag#testing)
+* **B** [NirSoft Freeware Utilities](https://www.nirsoft.net/) - Extensive collection of Windows system utilities, desktop tools, and password recovery applications.  · [#windows](Index-by-Tag#windows) [#utilities](Index-by-Tag#utilities) [#freeware](Index-by-Tag#freeware) · [M](For-Maciek)
+* **B** [Profile Studio - JSON Resume Generator](https://profile-studio.netlify.app/#/preview) - Browser-based generator and editor for JSON Resume files without registration or cloud data storage.  · [#resume](Index-by-Tag#resume) [#json](Index-by-Tag#json) [#career](Index-by-Tag#career)
+* **B** [How malloc broke Serenity's JPGLoader, or: how to win the lottery](https://sin-ack.github.io/posts/jpg-loader-bork/) - Detailed post-mortem debugging a memory allocation bug causing JPG image corruption in SerenityOS.  · [#debugging](Index-by-Tag#debugging) [#c](Index-by-Tag#c) [#memory](Index-by-Tag#memory) · [M](For-Maciek)
+* **B** [Codestral Mamba](https://mistral.ai/news/codestral-mamba/) - Mistral's code-generation LLM optimized for software development and automated programming tasks.  · [#llm-models](Index-by-Tag#llm-models) [#code-generation](Index-by-Tag#code-generation) [#mistral](Index-by-Tag#mistral)
+* **B** [Remix Tutorial (30 minutes)](https://remix.run/docs/en/main/start/tutorial) - Official quick-start tutorial covering Remix full-stack framework, routing, loaders, and forms.  · [#remix](Index-by-Tag#remix) [#react](Index-by-Tag#react) [#web-framework](Index-by-Tag#web-framework)
+* **B** [Airbyte OSS Quickstart](https://docs.airbyte.com/using-airbyte/getting-started/oss-quickstart) - Quickstart guide for deploying local Airbyte instance for ETL pipelines and data integration.  · [#data-integration](Index-by-Tag#data-integration) [#etl](Index-by-Tag#etl) [#airbyte](Index-by-Tag#airbyte)
+* **B** [micro-agent GitHub Repository](https://github.com/BuilderIO/micro-agent) - Open-source GitHub repository for BuilderIO's AI coding agent that generates production code.  · [#ai-agents](Index-by-Tag#ai-agents) [#code-generation](Index-by-Tag#code-generation) [#github](Index-by-Tag#github)
+* **B** [Pure CSS Framework](https://purecss.io/start/) - Minimal responsive CSS library with modular components for grids, forms, buttons, and tables.  · [#css-framework](Index-by-Tag#css-framework) [#minimal](Index-by-Tag#minimal) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Ollama: StarCoder](https://www.ollama.com/library/starcoder) - Open-source code-generation model trained on GitHub repositories for programming assistance.  · [#llm](Index-by-Tag#llm) [#code-generation](Index-by-Tag#code-generation) [#ollama](Index-by-Tag#ollama)
+* **B** [Ollama: Codestral](https://www.ollama.com/library/codestral) - Mistral's specialized code-generation LLM optimized for software development and debugging.  · [#llm](Index-by-Tag#llm) [#code-generation](Index-by-Tag#code-generation) [#ollama](Index-by-Tag#ollama)
+* **B** [SmoothMQ: An Improved Drop-in Replacement for SQS](https://github.com/poundifdef/SmoothMQ) - Developer-friendly message queue alternative to AWS SQS with improved local dev experience.  · [#message-queue](Index-by-Tag#message-queue) [#infrastructure](Index-by-Tag#infrastructure) [#aws](Index-by-Tag#aws)
+* **B** [Ollama: Mistral](https://www.ollama.com/library/mistral) - Capable general-purpose language model available locally through Ollama for various tasks.  · [#llm](Index-by-Tag#llm) [#local-models](Index-by-Tag#local-models) [#ollama](Index-by-Tag#ollama)
+* **B** [Figma AI](https://www.figma.com/ai/) - AI-powered creative assistant integrated into Figma for design ideation and augmentation.  · [#ai](Index-by-Tag#ai) [#design](Index-by-Tag#design) [#figma](Index-by-Tag#figma)
+* **B** [Ollama: StarCoder2](https://www.ollama.com/library/starcoder2) - Advanced code-generation model trained on diverse programming languages and repositories.  · [#llm](Index-by-Tag#llm) [#code-generation](Index-by-Tag#code-generation) [#ollama](Index-by-Tag#ollama)
+* **B** [Ollama: Nous Hermes2](https://www.ollama.com/library/nous-hermes2) - Instruction-tuned language model available locally for conversation and task completion.  · [#llm](Index-by-Tag#llm) [#local-models](Index-by-Tag#local-models) [#ollama](Index-by-Tag#ollama)
+* **B** [Ollama: CodeGemma](https://www.ollama.com/library/codegemma) - Google's lightweight code-generation model designed for local deployment and inference.  · [#llm](Index-by-Tag#llm) [#code-generation](Index-by-Tag#code-generation) [#ollama](Index-by-Tag#ollama)
+* **B** [Ollama: DeepSeek Coder v2](https://www.ollama.com/library/deepseek-coder-v2) - Specialized code-generation LLM optimized for software development and debugging tasks.  · [#llm](Index-by-Tag#llm) [#code-generation](Index-by-Tag#code-generation) [#ollama](Index-by-Tag#ollama)
+* **B** [Ollama: Phi3 Model](https://www.ollama.com/library/phi3) - Lightweight language model available locally via Ollama for inference and fine-tuning.  · [#llm](Index-by-Tag#llm) [#local-models](Index-by-Tag#local-models) [#ollama](Index-by-Tag#ollama)
+* **B** [ControlFlow: Take control of your AI agents](https://github.com/PrefectHQ/ControlFlow) - Framework for managing, directing, and controlling AI agent execution and behavior.  · [#ai-agents](Index-by-Tag#ai-agents) [#llm](Index-by-Tag#llm) [#control-flow](Index-by-Tag#control-flow)
+* **B** [Ollama: DeepSeek Coder](https://www.ollama.com/library/deepseek-coder) - Code-generation LLM specializing in multiple programming languages and frameworks.  · [#llm](Index-by-Tag#llm) [#code-generation](Index-by-Tag#code-generation) [#ollama](Index-by-Tag#ollama)
+* **B** [Ollama: CodeLlama](https://www.ollama.com/library/codellama) - Meta's code-specialized language model for programming tasks and code completion.  · [#llm](Index-by-Tag#llm) [#code-generation](Index-by-Tag#code-generation) [#ollama](Index-by-Tag#ollama)
+* **B** [Ollama: Dolphin Llama3](https://www.ollama.com/library/dolphin-llama3) - Fine-tuned large language model variant available for local inference via Ollama.  · [#llm](Index-by-Tag#llm) [#local-models](Index-by-Tag#local-models) [#ollama](Index-by-Tag#ollama)
+* **C** [Unquoted Service Paths: Security Vulnerability Report](https://devblogs.microsoft.com/oldnewthing/20240723-00/?p=110032) - Security article debunking unquoted service path vulnerabilities; read for Windows security education and script kiddie awareness.  · [#security](Index-by-Tag#security) [#windows](Index-by-Tag#windows)
+* **C** [BoringUI: JSON UI Generator](https://boringui.vercel.app/) - BoringUI generates beautiful UIs from JSON data; use for rapid prototyping interfaces from structured data.  · [#ui-design](Index-by-Tag#ui-design) [#web-tool](Index-by-Tag#web-tool) [#automation](Index-by-Tag#automation)
+* **C** [Builder.io - Visual Development Platform](https://builder.io/content) - Collaborative visual development platform connecting designers, PMs, and engineers to real codebases.  · [#web-dev](Index-by-Tag#web-dev) [#design](Index-by-Tag#design) [#collaboration](Index-by-Tag#collaboration)
+* **C** [Shapeshift: JSON Transform with Embeddings](https://github.com/rectanglehq/Shapeshift) - GitHub tool for transforming JSON objects using vector embeddings and AI-powered semantic operations.  · [#json](Index-by-Tag#json) [#ai](Index-by-Tag#ai) [#embeddings](Index-by-Tag#embeddings)
+* **C** [Snippp - Code Snippets Browser](https://snippp.io/browse/ts) - Searchable browser for TypeScript code snippets, patterns, and examples for common programming tasks.  · [#typescript](Index-by-Tag#typescript) [#code-snippets](Index-by-Tag#code-snippets) [#reference](Index-by-Tag#reference)
+* **C** [Which business do you guys think is gonna boom in next few years?](https://www.reddit.com/r/Entrepreneur/comments/1d9qm02/which_business_do_you_guys_think_is_gonna_boom_in/) - Reddit r/Entrepreneur discussion thread on emerging high-growth business opportunities and trends.  · [#business](Index-by-Tag#business) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#ideas](Index-by-Tag#ideas)
+* **C** [The Overengineered Resume](https://ktema.org/articles/the-overengineered-resume/) - Technical article on automating resume generation using Zola, JSON Resume, Weasyprint, and Nix.  · [#resume](Index-by-Tag#resume) [#automation](Index-by-Tag#automation) [#web-dev](Index-by-Tag#web-dev)
+* **C** [LearnWorlds - Course Platform](https://www.learnworlds.com/getstarted/) - Cloud platform offering 30-day free trial for creating online courses and training schools.  · [#education](Index-by-Tag#education) [#saas](Index-by-Tag#saas) [#course-platform](Index-by-Tag#course-platform)
+* **C** [React-JSS Playground](https://codesandbox.io/s/j3l06yyqpw) - Interactive CodeSandbox demonstrating React component styling with JSS (CSS-in-JS) library.  · [#react](Index-by-Tag#react) [#css-in-js](Index-by-Tag#css-in-js) [#jss](Index-by-Tag#jss) · [archived](https://web.archive.org/web/20240305081818/https://codesandbox.io/s/j3l06yyqpw)
+* **C** [$1 Million in Revenue on Amazon with Zero Employees](https://dollarsanity.com/amazon-fba-selling-my-products/) - Case study and strategies for building FBA business to $1M+ revenue with full automation.  · [#ecommerce](Index-by-Tag#ecommerce) [#amazon-fba](Index-by-Tag#amazon-fba) [#passive-income](Index-by-Tag#passive-income)
+* **C** [Webstudio Marketplace – SaaS Design Builder](https://apps.webstudio.is/builder/d0033ba8-1ffd-421b-ab79-c58400a2abfc) - (unverified - page not reachable)  · [#web-builder](Index-by-Tag#web-builder) [#design](Index-by-Tag#design) [#saas](Index-by-Tag#saas) · `dead`
+* **D** [EDU @ devstyle](https://edu.devstyle.pl/library) - (unverified - page not reachable)  · [#education](Index-by-Tag#education) [#polish](Index-by-Tag#polish) [#learning](Index-by-Tag#learning)
+* **D** [Elixir for Humans Who Know Python](https://hibox.live/elixir-for-humans-who-know-python#letsgo) - (unverified - page not reachable)  · [#elixir](Index-by-Tag#elixir) [#python](Index-by-Tag#python)
+* **D** [Launchrock - Landing Page Builder](https://builder.launchrock.com/site/1cjro9kgh97c9trvdlck32maj/manager#/builder-v2/) - (unverified - page not reachable)  · [#landing-pages](Index-by-Tag#landing-pages) [#saas](Index-by-Tag#saas)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [LosslessCut: The Swiss Army Knife of Lossless Video/Audio Editing](https://github.com/mifi/lossless-cut) - FFmpeg-based tool for lossless video and audio cutting without re-encoding or quality loss.  · [#video-editing](Index-by-Tag#video-editing) [#audio](Index-by-Tag#audio) [#ffmpeg](Index-by-Tag#ffmpeg) · [M](For-Maciek)
+* **B** [Orca: 2D Live Programming Language](https://100r.co/site/orca.html#versions) - Orca is a 2D esoteric live programming language where each letter is an operator; use for algorithmic music and visuals.  · [#esoteric-lang](Index-by-Tag#esoteric-lang) [#music-lang](Index-by-Tag#music-lang) [#creative-coding](Index-by-Tag#creative-coding) · [M](For-Maciek)
+* **B** [Orca-c: Live Programming in C](https://github.com/hundredrabbits/Orca-c) - Orca-c is a C-language port of Orca live programming environment; compile to run Orca on resource-constrained systems.  · [#orca](Index-by-Tag#orca) [#creative-coding](Index-by-Tag#creative-coding) [#music-lang](Index-by-Tag#music-lang) · [M](For-Maciek)
+* **B** [Koel - Personal Music Streaming Service](https://docs.koel.dev/guide/what-is-koel#installation) - Modern open-source personal music streaming service built with Laravel and Vue.js backend.  · [#music-streaming](Index-by-Tag#music-streaming) [#open-source](Index-by-Tag#open-source) [#music-tech](Index-by-Tag#music-tech) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Ronin: LISP Image Processing Tool](https://100r.co/site/ronin.html) - Ronin is a LISP-based image processing tool for automation; use to write procedural graphics and batch image operations.  · [#image-processing](Index-by-Tag#image-processing) [#lisp](Index-by-Tag#lisp) [#art-tool](Index-by-Tag#art-tool) · [M](For-Maciek)
+* **B** [Foliate — E-book Reader for Linux](https://johnfactotum.github.io/foliate/) - Open-source Linux ebook reader supporting multiple formats with customizable fonts, spacing, and color schemes.  · [#ebook-reader](Index-by-Tag#ebook-reader) [#linux](Index-by-Tag#linux) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **B** [Tracking a Cat with TensorFlow and Coral](https://medium.com/@iskandre/tracking-a-cat-with-tensorflow-object-detection-model-and-coral-edge-device-for-inference-541d8ddc26d9) - Practical project using TensorFlow object detection and Coral TPU for real-time pet tracking and monitoring.  · [#tensorflow](Index-by-Tag#tensorflow) [#edge-computing](Index-by-Tag#edge-computing) [#computer-vision](Index-by-Tag#computer-vision) · [M](For-Maciek)
+* **B** [Docker-OSX: Run macOS in Docker](https://github.com/sickcodes/Docker-OSX) - Docker-OSX runs full macOS virtual machines in Docker with X11; use for CI/CD testing or security research.  · [#docker](Index-by-Tag#docker) [#devops](Index-by-Tag#devops) [#systems](Index-by-Tag#systems) · [M](For-Maciek)
+* **C** [Ondřej Žára: Developer Tools and Utilities](https://ondras.zarovi.cz/#utils) - Ondřej Žára's homepage with development tools and utilities; browse for web development utility scripts and projects.  · [#web-dev](Index-by-Tag#web-dev) [#tools](Index-by-Tag#tools) [#utilities](Index-by-Tag#utilities)
+* **C** [tinyPod: Phone-Free Pocket Device](https://thetinypod.com/#how) - Minimalist pocket device concept designed to reduce smartphone dependence and reclaim focus.  · [#hardware](Index-by-Tag#hardware) [#minimalism](Index-by-Tag#minimalism) [#gadget](Index-by-Tag#gadget) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Psilocybin and Brain Plasticity Study](https://www.npr.org/sections/shots-health-news/2024/07/18/g-s1-11501/psilocybin-psychedelic-drug-brain-plasticity-depression-addiction) - Neuroscience research showing psilocybin disrupts brain networks, potentially enhancing plasticity for treating depression.  · [#psychedelics](Index-by-Tag#psychedelics) [#neuroscience](Index-by-Tag#neuroscience) [#brain-plasticity](Index-by-Tag#brain-plasticity)
+* **B** [Psilocybin Desynchronizes the Human Brain](https://www.nature.com/articles/s41586-024-07624-5) - Nature journal research on psilocybin's neurological mechanisms and brain desynchronization patterns.  · [#psychedelics](Index-by-Tag#psychedelics) [#neuroscience](Index-by-Tag#neuroscience) [#brain-plasticity](Index-by-Tag#brain-plasticity)
+* **C** [Magic Mushrooms and Human Consciousness](https://www.popularmechanics.com/science/a61678397/magic-mushrooms-psilocybin-human-consciousness/) - Article exploring how psilocybin shaped hominid consciousness and perception over millions of evolutionary years.  · [#psychedelics](Index-by-Tag#psychedelics) [#neuroscience](Index-by-Tag#neuroscience) [#evolution](Index-by-Tag#evolution)
+* **C** [Post-COVID Syndrome and Acetylcholine Dysfunction](https://bioelecmed.biomedcentral.com/articles/10.1186/s42234-023-00104-7) - Biomedical hypothesis linking post-COVID symptoms to acetylcholine dysregulation and nicotine responsiveness.  · [#neuroscience](Index-by-Tag#neuroscience) [#health](Index-by-Tag#health) [#covid-19](Index-by-Tag#covid-19)
+* **C** [Anxiety and Procrastination: How They're Connected and What to Do About It](https://solvingprocrastination.com/anxiety/) - Psychology-based guide linking anxiety and procrastination with practical strategies and interventions.  · [#anxiety](Index-by-Tag#anxiety) [#procrastination](Index-by-Tag#procrastination) [#psychology](Index-by-Tag#psychology)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2024**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-
-
-* [ | ronin | knowledge | 100R — ronin](https://100r.co/site/ronin.html)
-
-
-
-* [ | orca | knowledge | 100R — orca](https://100r.co/site/orca.html#versions)
-
-
-
-* [The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model. | Global navigation | Navigation Menu | facebookresearch/segment-anything-2: The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.](https://github.com/facebookresearch/segment-anything-2)
-
-
-
-* [Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers. | Global navigation | Navigation Menu | sickcodes/Docker-OSX: Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers.](https://github.com/sickcodes/Docker-OSX)
-
-
-
-* [ | microjs |  | Microjs: Fantastic Micro-Frameworks and Micro-Libraries for Fun and Profit!](http://microjs.com/#)
-
-
-
-* [Live Programming Environment(C Port) | Global navigation | Navigation Menu | hundredrabbits/Orca-c: Live Programming Environment(C Port)](https://github.com/hundredrabbits/Orca-c)
-
-
-
-* [ | JSON UI Generator |  | ](https://boringui.vercel.app/)
-
-
-
-* [oneiric tools Ondřej Žára](https://ondras.zarovi.cz/#utils)
-* [ | Unquoted service paths: The new frontier in script kiddie security vulnerability reports | 1 comment | Unquoted service paths: The new frontier in script kiddie security vulnerability reports - The Old New Thing](https://devblogs.microsoft.com/oldnewthing/20240723-00/?p=110032)
-* [Beyond hypermodern - python](https://rdrn.me/postmodern-python/) [[programming]]
-* [What PWA Can Do Today](https://whatpwacando.today/)
-* [Mistral NeMo - small model](https://mistral.ai/news/mistral-nemo/) [[AI]]
-* [Foliate - ebook reader linux](https://johnfactotum.github.io/foliate/)
-* [Codestral Mamba](https://mistral.ai/news/codestral-mamba/) [[AI]]
-* [1. SQLite Always Validates Its Inputs](https://www.sqlite.org/security.html)
-* [A scientist took a psychedelic drug — and watched his own brain 'fall apart'](https://www.npr.org/sections/shots-health-news/2024/07/18/g-s1-11501/psilocybin-psychedelic-drug-brain-plasticity-depression-addiction)
-* [Catalog of Dark Patterns](https://hallofshame.design/collection/)
-* [Snippets browser](https://snippp.io/browse/ts)
-* [Say hello to tinyPod.](https://thetinypod.com/#how)
-
-
-* [Ask HN: Lesser-known/underrated cool new web-oriented tech? | Hacker News](https://news.ycombinator.com/item?id=41049353)
-
-
-* [[Alfa Romeo]]
-* [tailwind Build your next idea even faster.](https://tailwindui.com/)
-* [Ask HN: How did you acquire your first customers for a consumer SaaS? | Hacker News](https://news.ycombinator.com/item?id=40996370)
-* [ Bulma Documentation](https://bulma.io/documentation/)
-* [PureCSS](https://purecss.io/start/)
-
-
-* [Magic Mushrooms May Have Shaped Our Consciousness](https://www.popularmechanics.com/science/a61678397/magic-mushrooms-psilocybin-human-consciousness/)
-
-* [Promises From The Ground Up](https://www.joshwcomeau.com/javascript/promises/)
-* [neuroplasticity](https://www.nature.com/articles/s41586-024-07624-5)
-* [
-        Transform JSON objects using vector embeddings
-      ](https://github.com/rectanglehq/Shapeshift)
-
-
-
-* [My habits](https://rdht.vercel.app/habits)
-
-
-
-* [API](https://revealjs.com/api/)
-
-
-
-* [Hakim El Hattab](https://hakim.se/)
-
-
-* [[Kursy]]
-* [Transfer learning and fine-tuning](https://www.tensorflow.org/tutorials/images/transfer_learning)
-
-
-
-* [Tracking a Cat with TensorFlow Object Detection Model and Coral Edge Device for Inference](https://medium.com/@iskandre/tracking-a-cat-with-tensorflow-object-detection-model-and-coral-edge-device-for-inference-541d8ddc26d9)
-
-
-
-* [unique collection of small and useful freeware utilities, NirSoft - freeware utilities: password recovery, system utilities, desktop utilities](https://www.nirsoft.net/)
-
-
-
-* [BoilerplateHub](https://boilerplatehub.com/)
-
-
-
-
-* [json resume - Profile Studio](https://profile-studio.netlify.app/#/preview)
-
-* [What Is Koel? ​](https://docs.koel.dev/guide/what-is-koel#installation)
-
-
-
-* [The Overengineered Resume with Zola, JSON Resume, Weasyprint, and Nix](https://ktema.org/articles/the-overengineered-resume/)
-
-
-
-* [airbyte ETL?](https://docs.airbyte.com/using-airbyte/getting-started/oss-quickstart)
-
-
-
-* [kursy devstyle](https://edu.devstyle.pl/library) [[kursy]]
-
-
-
-Tools:
-* [RelayThat](https://app.relaythat.com/template/271) [[tools]]
-* [launchrock](https://builder.launchrock.com/site/1cjro9kgh97c9trvdlck32maj/manager#/builder-v2/) [[tools]]
-
-
-* [Create your free online school!](https://www.learnworlds.com/getstarted/)
-
-
-
-
-* [phi3
-](https://www.ollama.com/library/phi3)
-
-
-* [deepseek-coder-v2
-](https://www.ollama.com/library/deepseek-coder-v2)
-
-
-* [mistral
-](https://www.ollama.com/library/mistral)
-
-
-* [dolphin-llama3
-](https://www.ollama.com/library/dolphin-llama3)
-
-
-* [starcoder2
-](https://www.ollama.com/library/starcoder2)
-
-
-
-* [nous-hermes2
-](https://www.ollama.com/library/nous-hermes2)
-
-
-* [starcoder
-](https://www.ollama.com/library/starcoder)
-
-
-
-* [!codestral
-](https://www.ollama.com/library/codestral)
-
-* [codegemma
-](https://www.ollama.com/library/codegemma)
-
-* [codellama
-](https://www.ollama.com/library/codellama)
-
-
-
-* [deepseek-coder
-](https://www.ollama.com/library/deepseek-coder) [[AI]]
-
-
-* [Introducing Micro Agent: An (Actually Reliable) AI Coding Agent](https://www.builder.io/blog/micro-agent)
-
-
-
-* [Builder.io: Visual Development Platform](https://builder.io/content)
-
-
-
-* [
-        An AI agent that writes (actually useful) code for you](https://github.com/BuilderIO/micro-agent)
-
-
-
-
-* [Is the post-COVID-19 syndrome a severe impairment of acetylcholine-orchestrated neuromodulation that responds to nicotine administration?](https://bioelecmed.biomedcentral.com/articles/10.1186/s42234-023-00104-7) [[covid]] [[medical]]
-
-* [jpeg debugging](https://sin-ack.github.io/posts/jpg-loader-bork/) [[folklore]]
-
-
-* [Mitigating Skeleton Key, a new type of generative AI jailbreak technique](https://www.microsoft.com/en-us/security/blog/2024/06/26/mitigating-skeleton-key-a-new-type-of-generative-ai-jailbreak-technique/)
-
-
-
-* [Pipes](https://www.pipes.digital/docs)
-
-
-
-* [Elixir for Humans Who Know Python](https://hibox.live/elixir-for-humans-who-know-python#letsgo)
-
-
-
-* [Take control of your AI agents](https://github.com/PrefectHQ/ControlFlow)
-
-
-
-* [The swiss army knife of lossless video/audio editing](https://github.com/mifi/lossless-cut)
-
-
-
-* [Chaos Engineering in Frontend Development: A Comprehensive Guide to Enhancing Application Resilience](https://omid.dev/2024/07/01/chaos-engineering-in-frontend-development/)
-
-
-
-* [
-        A drop-in replacement for SQS designed for great developer experience and efficiency.
-      ](https://github.com/poundifdef/SmoothMQ)
-
-
-
-* [Overview](https://reflowhq.com/projects/1788562313)
-
-
-
-* [React-JSS Playground - CodeSandbox](https://codesandbox.io/s/j3l06yyqpw)
-
-
-
-* [Remix Tutorial](https://remix.run/docs/en/main/start/tutorial)
-
-
-
-* [Marketplace - SaaS | Webstudio](https://apps.webstudio.is/builder/d0033ba8-1ffd-421b-ab79-c58400a2abfc)
-
-
-
-* [Your creativity, unblocked with Figma AI](https://www.figma.com/ai/)
-
-
-
-* [Builder.io: Visual Development Platform](https://builder.io/content)
-
-
-
-* [Which business do you guys think is gonna boom in next few years?](https://www.reddit.com/r/Entrepreneur/comments/1d9qm02/which_business_do_you_guys_think_is_gonna_boom_in/)
-
-
-
-* [Anxiety and Procrastination: How They’re Connected and What to Do About It](https://solvingprocrastination.com/anxiety/)
-
-
-
-* [$1 Million In Revenue On Amazon With Zero Employees](https://dollarsanity.com/amazon-fba-selling-my-products/)
-
-
-
-* [GraphRAG: New tool for complex data discovery now on GitHub](https://www.microsoft.com/en-us/research/blog/graphrag-new-tool-for-complex-data-discovery-now-on-github/)
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)
