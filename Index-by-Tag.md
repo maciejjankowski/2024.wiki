@@ -22,7 +22,7 @@
 * **C** [TextBundle: Standard Format for Text File Exchange](http://textbundle.org/) - Community standard for TextBundle format enabling seamless exchange of markdown and text files.
 * **C** [Free Gantt Chart No Sign-up](https://repsona.com/lp/free-gantt) - Online Gantt chart creation tool with instant project visualization and shareable links.
 * **D** [12ft.io: Paywall Bypass Tool](https://12ft.io/) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20250713174441/https://12ft.io/)
-* **D** [Aim, Fire, Scan: The 80/20 of Executing on Big Projects](https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20260218122222/https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a)
+* **D** [Aim, Fire, Scan: The 80/20 of Executing on Big Projects](https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a) - (unverified - page not reachable)
 * **D** [Why 100+ Developers Can't Ship Faster](https://www.greptile.com/blog/100-devs) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20250902004553/https://www.greptile.com/blog/100-devs)
 
 <a name="llm"></a>
@@ -287,7 +287,7 @@
 * **C** [Ondřej Žára: Developer Tools and Utilities](https://ondras.zarovi.cz/#utils) - Ondřej Žára's homepage with development tools and utilities; browse for web development utility scripts and projects.
 * **C** [Applications for Technical Theater](https://www.captitles.com/apps-for-technical-theatre) - Curated directory of 60+ apps for lighting, sound, projection, stage management, and theatrical production.
 * **C** [Alphana Dashboard](https://app.alphana.ai/dashboard/allApps) - Alphana is a dashboard for managing AI applications; use to organize and monitor AI agent workflows.
-* **D** [Free Tools to Build a Successful Startup](https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20240709063705/https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41)
+* **D** [Free Tools to Build a Successful Startup](https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41) - (unverified - page not reachable)
 
 <a name="dev-tools"></a>
 ## #dev-tools  (5)
@@ -323,7 +323,7 @@
 * **B** [Clean-Coder-AI: AI Developer & Project Manager](https://github.com/GregorD1A1/Clean-Coder-AI) - AI agents that plan projects in Todoist and execute code tasks automatically.
 * **C** [Free Gantt Chart No Sign-up](https://repsona.com/lp/free-gantt) - Online Gantt chart creation tool with instant project visualization and shareable links.
 * **C** [Lessons Learned in Project Management](https://activecollab.com/blog/project-management/lessons-learned) - Guide on capturing and applying lessons learned in project management with key steps.
-* **D** [Aim, Fire, Scan: The 80/20 of Executing on Big Projects](https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20260218122222/https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a)
+* **D** [Aim, Fire, Scan: The 80/20 of Executing on Big Projects](https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a) - (unverified - page not reachable)
 
 <a name="research"></a>
 ## #research  (5)
@@ -836,7 +836,7 @@
 ## #startup  (2)
 
 * **B** [How To Escape The Startup Trough Of Sorrow](https://www.briefmix.com/startup/trough-of-sorrow) - Framework for navigating early startup challenges through positioning, messaging, and market strategy.
-* **D** [Free Tools to Build a Successful Startup](https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20240709063705/https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41)
+* **D** [Free Tools to Build a Successful Startup](https://www.indiehackers.com/post/free-tools-to-build-a-successful-startup-4243fb1d41) - (unverified - page not reachable)
 
 <a name="text-to-speech"></a>
 ## #text-to-speech  (2)
@@ -1491,7 +1491,7 @@
 <a name="execution"></a>
 ## #execution  (1)
 
-* **D** [Aim, Fire, Scan: The 80/20 of Executing on Big Projects](https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20260218122222/https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a)
+* **D** [Aim, Fire, Scan: The 80/20 of Executing on Big Projects](https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a) - (unverified - page not reachable)
 
 <a name="feed-automation"></a>
 ## #feed-automation  (1)
